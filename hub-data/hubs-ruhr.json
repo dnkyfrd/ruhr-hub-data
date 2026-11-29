@@ -1,16 +1,16 @@
 [
   {
-    "id": "36488",
-    "name": "Eisenstraße",
-    "latitude": 51.4646538,
-    "longitude": 6.6464775,
+    "id": "34088",
+    "name": "Barop S-Bahnhof",
+    "latitude": 51.4764881,
+    "longitude": 7.431135,
     "bikes_available": null
   },
   {
-    "id": "33781",
-    "name": "Rathaus / Willy-Brandt-Platz",
-    "latitude": 51.4818439,
-    "longitude": 7.2150618,
+    "id": "33885",
+    "name": "Bredeney",
+    "latitude": 51.4101951,
+    "longitude": 6.992948,
     "bikes_available": null
   },
   {
@@ -21,73 +21,10 @@
     "bikes_available": null
   },
   {
-    "id": "34121",
-    "name": "Freibad Wolfssee",
-    "latitude": 51.3846316,
-    "longitude": 6.8005048,
-    "bikes_available": null
-  },
-  {
-    "id": "36671",
-    "name": "Busbahnhof Marl",
-    "latitude": 51.6539117,
-    "longitude": 7.0993278,
-    "bikes_available": null
-  },
-  {
-    "id": "36555",
-    "name": "Rumeln Markt",
-    "latitude": 51.4025918,
-    "longitude": 6.6597671,
-    "bikes_available": null
-  },
-  {
-    "id": "36357",
-    "name": "Teutoburger Straße",
-    "latitude": 51.5179329,
-    "longitude": 6.8840649,
-    "bikes_available": null
-  },
-  {
-    "id": "36406",
-    "name": "Haltepunkt Herten (Westf.)",
-    "latitude": 51.597619,
-    "longitude": 7.1380261,
-    "bikes_available": null
-  },
-  {
-    "id": "33794",
-    "name": "RWE Tower",
-    "latitude": 51.5167261,
-    "longitude": 7.461765,
-    "bikes_available": null
-  },
-  {
-    "id": "34076",
-    "name": "Rombergpark",
-    "latitude": 51.4843431,
-    "longitude": 7.469968,
-    "bikes_available": null
-  },
-  {
-    "id": "36688",
-    "name": "Graf Bismarck",
-    "latitude": 51.5444954,
-    "longitude": 7.0928715,
-    "bikes_available": null
-  },
-  {
-    "id": "33840",
-    "name": "Kettwig Brücke",
-    "latitude": 51.3613871,
-    "longitude": 6.937236,
-    "bikes_available": null
-  },
-  {
-    "id": "33804",
-    "name": "Unionstr.",
-    "latitude": 51.5130691,
-    "longitude": 7.448886,
+    "id": "34220",
+    "name": "Rathaus/ Innenstadt",
+    "latitude": 51.4391541,
+    "longitude": 7.336993,
     "bikes_available": null
   },
   {
@@ -98,381 +35,24 @@
     "bikes_available": null
   },
   {
-    "id": "34058",
-    "name": "HS f. Gesundheit / Veranstaltungszentrum",
-    "latitude": 51.447749,
-    "longitude": 7.2465449,
+    "id": "36947",
+    "name": "Parkbad Ickern",
+    "latitude": 51.5910573,
+    "longitude": 7.3266691,
     "bikes_available": null
   },
   {
-    "id": "36584",
-    "name": "Lindenhorst",
-    "latitude": 51.5538068,
-    "longitude": 7.4470467,
+    "id": "36595",
+    "name": "Uhlandstr./Haydenstr.",
+    "latitude": 51.5261892,
+    "longitude": 7.4570255,
     "bikes_available": null
   },
   {
-    "id": "36571",
-    "name": "Westf. Klinik",
-    "latitude": 51.5056455,
-    "longitude": 7.5459132,
-    "bikes_available": null
-  },
-  {
-    "id": "36321",
-    "name": "Bahnhof Heessen",
-    "latitude": 51.708791,
-    "longitude": 7.832132,
-    "bikes_available": null
-  },
-  {
-    "id": "36528",
-    "name": "Hamborn Amtsgericht",
-    "latitude": 51.4943382,
-    "longitude": 6.773129,
-    "bikes_available": null
-  },
-  {
-    "id": "36337",
-    "name": "Stadtteilzentrum Nord",
-    "latitude": 51.69062,
-    "longitude": 7.787535,
-    "bikes_available": null
-  },
-  {
-    "id": "34024",
-    "name": "RUB IC",
-    "latitude": 51.4461641,
-    "longitude": 7.264935,
-    "bikes_available": null
-  },
-  {
-    "id": "36628",
-    "name": "Linden Zentrum",
-    "latitude": 51.429546,
-    "longitude": 7.166128,
-    "bikes_available": null
-  },
-  {
-    "id": "37351",
-    "name": "FH Sonnenstraße",
-    "latitude": 51.50662,
-    "longitude": 7.455751,
-    "bikes_available": null
-  },
-  {
-    "id": "37404",
-    "name": "Frohlinde",
-    "latitude": 51.5281742,
-    "longitude": 7.3558489,
-    "bikes_available": null
-  },
-  {
-    "id": "33972",
-    "name": "M1 - Tenderweg",
-    "latitude": 51.4759371,
-    "longitude": 6.986811,
-    "bikes_available": null
-  },
-  {
-    "id": "36941",
-    "name": "Holzstraße / Frebergstraße",
-    "latitude": 51.5539678,
-    "longitude": 7.3067839,
-    "bikes_available": null
-  },
-  {
-    "id": "36958",
-    "name": "Melanchthonplatz",
-    "latitude": 51.520914,
-    "longitude": 7.0571,
-    "bikes_available": null
-  },
-  {
-    "id": "36333",
-    "name": "Schwimmbad Berge",
-    "latitude": 51.652113,
-    "longitude": 7.836362,
-    "bikes_available": null
-  },
-  {
-    "id": "36692",
-    "name": "Schloss Berge",
-    "latitude": 51.568367,
-    "longitude": 7.0688724,
-    "bikes_available": null
-  },
-  {
-    "id": "36359",
-    "name": "Heidekirche",
-    "latitude": 51.5076206,
-    "longitude": 6.8694276,
-    "bikes_available": null
-  },
-  {
-    "id": "34053",
-    "name": "HSHL Campus Hamm",
-    "latitude": 51.6825641,
-    "longitude": 7.840092,
-    "bikes_available": null
-  },
-  {
-    "id": "34217",
-    "name": "Pferdebachstr./Ziegelstr.",
-    "latitude": 51.4484991,
-    "longitude": 7.347902,
-    "bikes_available": null
-  },
-  {
-    "id": "36413",
-    "name": "Copa Ca Backum",
-    "latitude": 51.6027172,
-    "longitude": 7.1394602,
-    "bikes_available": null
-  },
-  {
-    "id": "34219",
-    "name": "Stockum",
-    "latitude": 51.4699091,
-    "longitude": 7.369584,
-    "bikes_available": null
-  },
-  {
-    "id": "36324",
-    "name": "Herringer Markt",
-    "latitude": 51.659953,
-    "longitude": 7.742565,
-    "bikes_available": null
-  },
-  {
-    "id": "34017",
-    "name": "Jugendherberge/Stadion",
-    "latitude": 51.4106375,
-    "longitude": 6.777787,
-    "bikes_available": null
-  },
-  {
-    "id": "36577",
-    "name": "Asseln/Aplerbecker Str.",
-    "latitude": 51.5278804,
-    "longitude": 7.5837649,
-    "bikes_available": null
-  },
-  {
-    "id": "36283",
-    "name": "Kirschenallee",
-    "latitude": 51.4563049,
-    "longitude": 6.6540746,
-    "bikes_available": null
-  },
-  {
-    "id": "36420",
-    "name": "Rapen",
-    "latitude": 51.6460118,
-    "longitude": 7.2773293,
-    "bikes_available": null
-  },
-  {
-    "id": "33833",
-    "name": "Viehofer Str. 41",
-    "latitude": 51.4613611,
-    "longitude": 7.013503,
-    "bikes_available": null
-  },
-  {
-    "id": "34092",
-    "name": "Ruhrbahn Essen",
-    "latitude": 51.4371491,
-    "longitude": 7.001477,
-    "bikes_available": null
-  },
-  {
-    "id": "34040",
-    "name": "Waldring / U35",
-    "latitude": 51.4684391,
-    "longitude": 7.227046,
-    "bikes_available": null
-  },
-  {
-    "id": "33898",
-    "name": "Wehrstr. / Mellinghofer Str.",
-    "latitude": 51.4705671,
-    "longitude": 6.886126,
-    "bikes_available": null
-  },
-  {
-    "id": "34283",
-    "name": "Langenfeldstr./Düsseld. Str. Be-MoVe Mobilp.",
-    "latitude": 51.4048501,
-    "longitude": 6.87492,
-    "bikes_available": null
-  },
-  {
-    "id": "36691",
-    "name": "Consol Park",
-    "latitude": 51.5305487,
-    "longitude": 7.1110321,
-    "bikes_available": null
-  },
-  {
-    "id": "36340",
-    "name": "Wasserskianlage Haaren",
-    "latitude": 51.698469,
-    "longitude": 7.916003,
-    "bikes_available": null
-  },
-  {
-    "id": "34229",
-    "name": "Wiesenviertel",
-    "latitude": 51.4376741,
-    "longitude": 7.333514,
-    "bikes_available": null
-  },
-  {
-    "id": "33789",
-    "name": "Untere Hochstr.",
-    "latitude": 51.5190361,
-    "longitude": 6.925948,
-    "bikes_available": null
-  },
-  {
-    "id": "36643",
-    "name": "Tippelsberg",
-    "latitude": 51.5056807,
-    "longitude": 7.2294578,
-    "bikes_available": null
-  },
-  {
-    "id": "36960",
-    "name": "Resser Mark",
-    "latitude": 51.563602,
-    "longitude": 7.108981,
-    "bikes_available": null
-  },
-  {
-    "id": "36925",
-    "name": "Stuckenbusch",
-    "latitude": 51.592251,
-    "longitude": 7.178394,
-    "bikes_available": null
-  },
-  {
-    "id": "34242",
-    "name": "Wananas",
-    "latitude": 51.5404031,
-    "longitude": 7.1708,
-    "bikes_available": null
-  },
-  {
-    "id": "34088",
-    "name": "Barop S-Bahnhof",
-    "latitude": 51.4764881,
-    "longitude": 7.431135,
-    "bikes_available": null
-  },
-  {
-    "id": "34018",
-    "name": "Buscheyplatz",
-    "latitude": 51.4497581,
-    "longitude": 7.262644,
-    "bikes_available": null
-  },
-  {
-    "id": "34079",
-    "name": "Neidenburger Straße",
-    "latitude": 51.5729351,
-    "longitude": 7.033295,
-    "bikes_available": null
-  },
-  {
-    "id": "36590",
-    "name": "Revierpark Wischlingen",
-    "latitude": 51.5188402,
-    "longitude": 7.4068125,
-    "bikes_available": null
-  },
-  {
-    "id": "33994",
-    "name": "Lennershof",
-    "latitude": 51.4506591,
-    "longitude": 7.265415,
-    "bikes_available": null
-  },
-  {
-    "id": "36635",
-    "name": "Nörenbergstr. / Rutgerweg",
-    "latitude": 51.4943906,
-    "longitude": 7.3038018,
-    "bikes_available": null
-  },
-  {
-    "id": "36690",
-    "name": "Markt Resse",
-    "latitude": 51.5816163,
-    "longitude": 7.1054911,
-    "bikes_available": null
-  },
-  {
-    "id": "34072",
-    "name": "HBF Witten",
-    "latitude": 51.4356411,
-    "longitude": 7.330779,
-    "bikes_available": null
-  },
-  {
-    "id": "34149",
-    "name": "Spar- und Bauverein Unionviertel",
-    "latitude": 51.5107391,
-    "longitude": 7.443023,
-    "bikes_available": null
-  },
-  {
-    "id": "36531",
-    "name": "Arndtstr./Friesenstr.",
-    "latitude": 51.4684694,
-    "longitude": 6.7260835,
-    "bikes_available": null
-  },
-  {
-    "id": "34193",
-    "name": "Südliche Innenstadt",
-    "latitude": 51.6107811,
-    "longitude": 7.523826,
-    "bikes_available": null
-  },
-  {
-    "id": "36917",
-    "name": "Schulstraße",
-    "latitude": 51.6092113,
-    "longitude": 7.2610226,
-    "bikes_available": null
-  },
-  {
-    "id": "36362",
-    "name": "Stadion Niederrhein",
-    "latitude": 51.4946382,
-    "longitude": 6.8553544,
-    "bikes_available": null
-  },
-  {
-    "id": "34122",
-    "name": "Sternbuschweg/Koloniestr.",
-    "latitude": 51.4207876,
-    "longitude": 6.7841173,
-    "bikes_available": null
-  },
-  {
-    "id": "34252",
-    "name": "Eltingstraße",
-    "latitude": 51.4657081,
-    "longitude": 7.015358,
-    "bikes_available": null
-  },
-  {
-    "id": "36503",
-    "name": "Rheinstraße",
-    "latitude": 51.4108382,
-    "longitude": 6.5976822,
+    "id": "36357",
+    "name": "Teutoburger Straße",
+    "latitude": 51.5179329,
+    "longitude": 6.8840649,
     "bikes_available": null
   },
   {
@@ -483,31 +63,59 @@
     "bikes_available": null
   },
   {
-    "id": "34104",
-    "name": "Rüschebrinkstrasse",
-    "latitude": 51.5209871,
-    "longitude": 7.520378,
+    "id": "34048",
+    "name": "Klarastraße",
+    "latitude": 51.4391731,
+    "longitude": 7.010677,
     "bikes_available": null
   },
   {
-    "id": "36561",
-    "name": "Glückauf-Halle",
-    "latitude": 51.4520959,
-    "longitude": 6.6822134,
+    "id": "36406",
+    "name": "Haltepunkt Herten (Westf.)",
+    "latitude": 51.597619,
+    "longitude": 7.1380261,
     "bikes_available": null
   },
   {
-    "id": "36572",
-    "name": "Bf Sölde",
-    "latitude": 51.4952858,
-    "longitude": 7.5879543,
+    "id": "36503",
+    "name": "Rheinstraße",
+    "latitude": 51.4108382,
+    "longitude": 6.5976822,
     "bikes_available": null
   },
   {
-    "id": "36418",
-    "name": "Hünenenplatz",
-    "latitude": 51.6492792,
-    "longitude": 7.2537429,
+    "id": "34235",
+    "name": "Cranachhöfen Be-MoVe Mobilpunkt",
+    "latitude": 51.4381341,
+    "longitude": 6.990594,
+    "bikes_available": null
+  },
+  {
+    "id": "33988",
+    "name": "Wintgenstr.",
+    "latitude": 51.4394548,
+    "longitude": 6.7829029,
+    "bikes_available": null
+  },
+  {
+    "id": "36961",
+    "name": "Schulte-im-Hofe Platz",
+    "latitude": 51.498165,
+    "longitude": 7.13331,
+    "bikes_available": null
+  },
+  {
+    "id": "36938",
+    "name": "Engellaustraße",
+    "latitude": 51.5545529,
+    "longitude": 7.2945799,
+    "bikes_available": null
+  },
+  {
+    "id": "36555",
+    "name": "Rumeln Markt",
+    "latitude": 51.4025918,
+    "longitude": 6.6597671,
     "bikes_available": null
   },
   {
@@ -518,10 +126,444 @@
     "bikes_available": null
   },
   {
-    "id": "36550",
-    "name": "Rheinhausen Ost Bf",
-    "latitude": 51.4014617,
-    "longitude": 6.7237254,
+    "id": "34219",
+    "name": "Stockum",
+    "latitude": 51.4699091,
+    "longitude": 7.369584,
+    "bikes_available": null
+  },
+  {
+    "id": "34234",
+    "name": "Witteringstraße 64 Be-MoVe Mobilpunkt",
+    "latitude": 51.4412491,
+    "longitude": 7.011879,
+    "bikes_available": null
+  },
+  {
+    "id": "34267",
+    "name": "Dorfstraße",
+    "latitude": 51.3940551,
+    "longitude": 7.21577,
+    "bikes_available": null
+  },
+  {
+    "id": "36584",
+    "name": "Lindenhorst",
+    "latitude": 51.5538068,
+    "longitude": 7.4470467,
+    "bikes_available": null
+  },
+  {
+    "id": "33898",
+    "name": "Wehrstr. / Mellinghofer Str.",
+    "latitude": 51.4705671,
+    "longitude": 6.886126,
+    "bikes_available": null
+  },
+  {
+    "id": "36571",
+    "name": "Westf. Klinik",
+    "latitude": 51.5056455,
+    "longitude": 7.5459132,
+    "bikes_available": null
+  },
+  {
+    "id": "36698",
+    "name": "Stadthafen",
+    "latitude": 51.5365245,
+    "longitude": 7.0727794,
+    "bikes_available": null
+  },
+  {
+    "id": "36321",
+    "name": "Bahnhof Heessen",
+    "latitude": 51.708791,
+    "longitude": 7.832132,
+    "bikes_available": null
+  },
+  {
+    "id": "33807",
+    "name": "AKAFÖ Auf der Papenburg",
+    "latitude": 51.4544341,
+    "longitude": 7.259746,
+    "bikes_available": null
+  },
+  {
+    "id": "34233",
+    "name": "Berliner Straße Be-MoVe Mobilpunkt",
+    "latitude": 51.4479691,
+    "longitude": 6.973464,
+    "bikes_available": null
+  },
+  {
+    "id": "34194",
+    "name": "Schützenhof",
+    "latitude": 51.6223311,
+    "longitude": 7.526536,
+    "bikes_available": null
+  },
+  {
+    "id": "33915",
+    "name": "Altenessen Bahnhof",
+    "latitude": 51.4844901,
+    "longitude": 7.008773,
+    "bikes_available": null
+  },
+  {
+    "id": "33852",
+    "name": "Zoom-Erlebniswelt",
+    "latitude": 51.5417851,
+    "longitude": 7.110326,
+    "bikes_available": null
+  },
+  {
+    "id": "37356",
+    "name": "Essen West 2",
+    "latitude": 51.455067,
+    "longitude": 6.980507,
+    "bikes_available": null
+  },
+  {
+    "id": "36690",
+    "name": "Markt Resse",
+    "latitude": 51.5816163,
+    "longitude": 7.1054911,
+    "bikes_available": null
+  },
+  {
+    "id": "36643",
+    "name": "Tippelsberg",
+    "latitude": 51.5056807,
+    "longitude": 7.2294578,
+    "bikes_available": null
+  },
+  {
+    "id": "36628",
+    "name": "Linden Zentrum",
+    "latitude": 51.429546,
+    "longitude": 7.166128,
+    "bikes_available": null
+  },
+  {
+    "id": "36941",
+    "name": "Holzstraße / Frebergstraße",
+    "latitude": 51.5539678,
+    "longitude": 7.3067839,
+    "bikes_available": null
+  },
+  {
+    "id": "36413",
+    "name": "Copa Ca Backum",
+    "latitude": 51.6027172,
+    "longitude": 7.1394602,
+    "bikes_available": null
+  },
+  {
+    "id": "34213",
+    "name": "Marktstr. / Wörthstr.",
+    "latitude": 51.4686471,
+    "longitude": 6.855042,
+    "bikes_available": null
+  },
+  {
+    "id": "34253",
+    "name": "Revierpark Nienhausen",
+    "latitude": 51.5038021,
+    "longitude": 7.0659328,
+    "bikes_available": null
+  },
+  {
+    "id": "36692",
+    "name": "Schloss Berge",
+    "latitude": 51.568367,
+    "longitude": 7.0688724,
+    "bikes_available": null
+  },
+  {
+    "id": "33889",
+    "name": "Buer Nordbahnhof",
+    "latitude": 51.5872101,
+    "longitude": 7.050219,
+    "bikes_available": null
+  },
+  {
+    "id": "37047",
+    "name": "Salzlager",
+    "latitude": 51.4883976,
+    "longitude": 7.0353795,
+    "bikes_available": null
+  },
+  {
+    "id": "36944",
+    "name": "Wilhelmstraße Hangweg",
+    "latitude": 51.5562476,
+    "longitude": 7.3184417,
+    "bikes_available": null
+  },
+  {
+    "id": "35131",
+    "name": "Alte Landstr.",
+    "latitude": 51.5287036,
+    "longitude": 7.0102101,
+    "bikes_available": null
+  },
+  {
+    "id": "33778",
+    "name": "Dahlhausen Bahnhof",
+    "latitude": 51.4265211,
+    "longitude": 7.142546,
+    "bikes_available": null
+  },
+  {
+    "id": "33814",
+    "name": "Westfalenpark",
+    "latitude": 51.4961091,
+    "longitude": 7.47012,
+    "bikes_available": null
+  },
+  {
+    "id": "36625",
+    "name": "Königsallee / Markstr.",
+    "latitude": 51.4467598,
+    "longitude": 7.2270237,
+    "bikes_available": null
+  },
+  {
+    "id": "36486",
+    "name": "Repelen Markt",
+    "latitude": 51.4898541,
+    "longitude": 6.601334,
+    "bikes_available": null
+  },
+  {
+    "id": "33858",
+    "name": "Freiheit",
+    "latitude": 51.5815331,
+    "longitude": 7.050809,
+    "bikes_available": null
+  },
+  {
+    "id": "36470",
+    "name": "Datteler Berg II",
+    "latitude": 51.6583122,
+    "longitude": 7.3337922,
+    "bikes_available": null
+  },
+  {
+    "id": "33822",
+    "name": "Hansegracht",
+    "latitude": 51.4405706,
+    "longitude": 6.7702128,
+    "bikes_available": null
+  },
+  {
+    "id": "34283",
+    "name": "Langenfeldstr./Düsseld. Str. Be-MoVe Mobilp.",
+    "latitude": 51.4048501,
+    "longitude": 6.87492,
+    "bikes_available": null
+  },
+  {
+    "id": "36340",
+    "name": "Wasserskianlage Haaren",
+    "latitude": 51.698469,
+    "longitude": 7.916003,
+    "bikes_available": null
+  },
+  {
+    "id": "34248",
+    "name": "Sparkasse Brambauer",
+    "latitude": 51.5977881,
+    "longitude": 7.452325,
+    "bikes_available": null
+  },
+  {
+    "id": "36960",
+    "name": "Resser Mark",
+    "latitude": 51.563602,
+    "longitude": 7.108981,
+    "bikes_available": null
+  },
+  {
+    "id": "36733",
+    "name": "LWL Zeche Nachtigall",
+    "latitude": 51.4291568,
+    "longitude": 7.3126255,
+    "bikes_available": null
+  },
+  {
+    "id": "34242",
+    "name": "Wananas",
+    "latitude": 51.5404031,
+    "longitude": 7.1708,
+    "bikes_available": null
+  },
+  {
+    "id": "36396",
+    "name": "Marktplatz Waltrop",
+    "latitude": 51.6237678,
+    "longitude": 7.3992794,
+    "bikes_available": null
+  },
+  {
+    "id": "36649",
+    "name": "Werner Markt",
+    "latitude": 51.4878845,
+    "longitude": 7.306892,
+    "bikes_available": null
+  },
+  {
+    "id": "36577",
+    "name": "Asseln/Aplerbecker Str.",
+    "latitude": 51.5278804,
+    "longitude": 7.5837649,
+    "bikes_available": null
+  },
+  {
+    "id": "36635",
+    "name": "Nörenbergstr. / Rutgerweg",
+    "latitude": 51.4943906,
+    "longitude": 7.3038018,
+    "bikes_available": null
+  },
+  {
+    "id": "36587",
+    "name": "Grotenbachstr.",
+    "latitude": 51.4681602,
+    "longitude": 7.4335519,
+    "bikes_available": null
+  },
+  {
+    "id": "33972",
+    "name": "M1 - Tenderweg",
+    "latitude": 51.4759371,
+    "longitude": 6.986811,
+    "bikes_available": null
+  },
+  {
+    "id": "34181",
+    "name": "Wanner Markt",
+    "latitude": 51.5387151,
+    "longitude": 7.155785,
+    "bikes_available": null
+  },
+  {
+    "id": "37404",
+    "name": "Frohlinde",
+    "latitude": 51.5281742,
+    "longitude": 7.3558489,
+    "bikes_available": null
+  },
+  {
+    "id": "36531",
+    "name": "Arndtstr./Friesenstr.",
+    "latitude": 51.4684694,
+    "longitude": 6.7260835,
+    "bikes_available": null
+  },
+  {
+    "id": "34004",
+    "name": "RUB Fakultät für Sportwissenschaft",
+    "latitude": 51.4480161,
+    "longitude": 7.245559,
+    "bikes_available": null
+  },
+  {
+    "id": "36592",
+    "name": "Fredenbaum",
+    "latitude": 51.5368896,
+    "longitude": 7.4567127,
+    "bikes_available": null
+  },
+  {
+    "id": "33785",
+    "name": "Pferdemarkt",
+    "latitude": 51.5220821,
+    "longitude": 6.923651,
+    "bikes_available": null
+  },
+  {
+    "id": "36326",
+    "name": "Maxipark",
+    "latitude": 51.685854,
+    "longitude": 7.883841,
+    "bikes_available": null
+  },
+  {
+    "id": "34026",
+    "name": "RUB MA",
+    "latitude": 51.4455641,
+    "longitude": 7.259006,
+    "bikes_available": null
+  },
+  {
+    "id": "36469",
+    "name": "Rathaus Datteln",
+    "latitude": 51.6565119,
+    "longitude": 7.3473926,
+    "bikes_available": null
+  },
+  {
+    "id": "34096",
+    "name": "Barop Parkhaus",
+    "latitude": 51.4823777,
+    "longitude": 7.4331707,
+    "bikes_available": null
+  },
+  {
+    "id": "36324",
+    "name": "Herringer Markt",
+    "latitude": 51.659953,
+    "longitude": 7.742565,
+    "bikes_available": null
+  },
+  {
+    "id": "34100",
+    "name": "Mülheim an der Ruhr HBF Nordeingang",
+    "latitude": 51.4316211,
+    "longitude": 6.886062,
+    "bikes_available": null
+  },
+  {
+    "id": "36453",
+    "name": "Georgplatz",
+    "latitude": 51.6599968,
+    "longitude": 6.9543762,
+    "bikes_available": null
+  },
+  {
+    "id": "34175",
+    "name": "Lahariplatz",
+    "latitude": 51.4707991,
+    "longitude": 7.267362,
+    "bikes_available": null
+  },
+  {
+    "id": "34245",
+    "name": "Dortmunder Straße",
+    "latitude": 51.6119811,
+    "longitude": 7.513998,
+    "bikes_available": null
+  },
+  {
+    "id": "36333",
+    "name": "Schwimmbad Berge",
+    "latitude": 51.652113,
+    "longitude": 7.836362,
+    "bikes_available": null
+  },
+  {
+    "id": "36359",
+    "name": "Heidekirche",
+    "latitude": 51.5076206,
+    "longitude": 6.8694276,
+    "bikes_available": null
+  },
+  {
+    "id": "36956",
+    "name": "Edeka Gronemann",
+    "latitude": 51.5474251,
+    "longitude": 7.3179157,
     "bikes_available": null
   },
   {
@@ -539,17 +581,17 @@
     "bikes_available": null
   },
   {
-    "id": "36368",
-    "name": "Grenzstr.",
-    "latitude": 51.4650265,
-    "longitude": 6.8486795,
+    "id": "36528",
+    "name": "Hamborn Amtsgericht",
+    "latitude": 51.4943382,
+    "longitude": 6.773129,
     "bikes_available": null
   },
   {
-    "id": "33783",
-    "name": "Bermuda 3Eck / Konrad-Adenauer-Platz",
-    "latitude": 51.4752991,
-    "longitude": 7.215754,
+    "id": "36687",
+    "name": "Bismarckstraße",
+    "latitude": 51.5242152,
+    "longitude": 7.1022101,
     "bikes_available": null
   },
   {
@@ -560,24 +602,10 @@
     "bikes_available": null
   },
   {
-    "id": "36706",
-    "name": "Leipziger Straße",
-    "latitude": 51.519152,
-    "longitude": 7.0988375,
-    "bikes_available": null
-  },
-  {
-    "id": "34003",
-    "name": "RUB CASPO / Botanischer Garten",
-    "latitude": 51.4425121,
-    "longitude": 7.263026,
-    "bikes_available": null
-  },
-  {
-    "id": "34274",
-    "name": "Alte Ruhrorter Str./Duisport",
-    "latitude": 51.4491102,
-    "longitude": 6.7423707,
+    "id": "36681",
+    "name": "Haltestelle Paracelsus-Klinik",
+    "latitude": 51.6640997,
+    "longitude": 7.1231095,
     "bikes_available": null
   },
   {
@@ -585,6 +613,13 @@
     "name": "Revierpark Vonderort",
     "latitude": 51.5084465,
     "longitude": 6.9033908,
+    "bikes_available": null
+  },
+  {
+    "id": "34049",
+    "name": "Rüttenscheider Platz",
+    "latitude": 51.4381431,
+    "longitude": 7.007405,
     "bikes_available": null
   },
   {
@@ -602,80 +637,59 @@
     "bikes_available": null
   },
   {
-    "id": "34115",
-    "name": "Emil-Figge-Strasse 9",
-    "latitude": 51.4929471,
-    "longitude": 7.430127,
+    "id": "33789",
+    "name": "Untere Hochstr.",
+    "latitude": 51.5190361,
+    "longitude": 6.925948,
     "bikes_available": null
   },
   {
-    "id": "36469",
-    "name": "Rathaus Datteln",
-    "latitude": 51.6565119,
-    "longitude": 7.3473926,
+    "id": "36954",
+    "name": "Recklinghauser Straße / Nordstraße",
+    "latitude": 51.5928555,
+    "longitude": 7.3163856,
     "bikes_available": null
   },
   {
-    "id": "36969",
-    "name": "Mühlenstraße",
-    "latitude": 51.7437448,
-    "longitude": 7.1879023,
+    "id": "36362",
+    "name": "Stadion Niederrhein",
+    "latitude": 51.4946382,
+    "longitude": 6.8553544,
     "bikes_available": null
   },
   {
-    "id": "36405",
-    "name": "Herten Mitte",
-    "latitude": 51.5948245,
-    "longitude": 7.1394145,
+    "id": "36728",
+    "name": "Rosenhügel",
+    "latitude": 51.543576,
+    "longitude": 7.018639,
     "bikes_available": null
   },
   {
-    "id": "36566",
-    "name": "Bissingheim Dorfplatz",
-    "latitude": 51.3922278,
-    "longitude": 6.8117633,
+    "id": "36700",
+    "name": "Schaffrathstraße",
+    "latitude": 51.5607028,
+    "longitude": 7.0253335,
     "bikes_available": null
   },
   {
-    "id": "36930",
-    "name": "Altstadt Marktplatz",
-    "latitude": 51.5478185,
-    "longitude": 7.3113286,
+    "id": "34076",
+    "name": "Rombergpark",
+    "latitude": 51.4843431,
+    "longitude": 7.469968,
     "bikes_available": null
   },
   {
-    "id": "36618",
-    "name": "Park am Ehrenmal",
-    "latitude": 51.4764168,
-    "longitude": 7.1418758,
+    "id": "36724",
+    "name": "Josefkirche",
+    "latitude": 51.573088,
+    "longitude": 6.951436,
     "bikes_available": null
   },
   {
-    "id": "36681",
-    "name": "Haltestelle Paracelsus-Klinik",
-    "latitude": 51.6640997,
-    "longitude": 7.1231095,
-    "bikes_available": null
-  },
-  {
-    "id": "33858",
-    "name": "Freiheit",
-    "latitude": 51.5815331,
-    "longitude": 7.050809,
-    "bikes_available": null
-  },
-  {
-    "id": "36592",
-    "name": "Fredenbaum",
-    "latitude": 51.5368896,
-    "longitude": 7.4567127,
-    "bikes_available": null
-  },
-  {
-    "id": "34023",
-    "name": "RUB ID",
-    "latitude": 51.4467161,
-    "longitude": 7.266634,
+    "id": "36424",
+    "name": "Jugendherberge",
+    "latitude": 51.7508954,
+    "longitude": 7.2457886,
     "bikes_available": null
   },
   {
@@ -686,10 +700,10 @@
     "bikes_available": null
   },
   {
-    "id": "36911",
-    "name": "Kreishaus",
-    "latitude": 51.609183,
-    "longitude": 7.20416,
+    "id": "36558",
+    "name": "Johanniter-Krankenhaus",
+    "latitude": 51.4125193,
+    "longitude": 6.6972807,
     "bikes_available": null
   },
   {
@@ -707,108 +721,87 @@
     "bikes_available": null
   },
   {
-    "id": "33778",
-    "name": "Dahlhausen Bahnhof",
-    "latitude": 51.4265211,
-    "longitude": 7.142546,
+    "id": "36433",
+    "name": "Marktplatz Mitte",
+    "latitude": 51.5711347,
+    "longitude": 6.9948627,
     "bikes_available": null
   },
   {
-    "id": "34220",
-    "name": "Rathaus/ Innenstadt",
-    "latitude": 51.4391541,
-    "longitude": 7.336993,
+    "id": "36585",
+    "name": "Hacheney",
+    "latitude": 51.4763125,
+    "longitude": 7.4758799,
     "bikes_available": null
   },
   {
-    "id": "36396",
-    "name": "Marktplatz Waltrop",
-    "latitude": 51.6237678,
-    "longitude": 7.3992794,
+    "id": "36618",
+    "name": "Park am Ehrenmal",
+    "latitude": 51.4764168,
+    "longitude": 7.1418758,
     "bikes_available": null
   },
   {
-    "id": "36667",
-    "name": "Bürgerbad an der Loemühle",
-    "latitude": 51.6570953,
-    "longitude": 7.139267,
+    "id": "33896",
+    "name": "Innenstadt Alt-OB/Bert-Brecht-Haus",
+    "latitude": 51.4702501,
+    "longitude": 6.851928,
     "bikes_available": null
   },
   {
-    "id": "35129",
-    "name": "Heßlerstraße",
-    "latitude": 51.5090117,
-    "longitude": 7.0075991,
+    "id": "33839",
+    "name": "Uniklinikum",
+    "latitude": 51.4362101,
+    "longitude": 6.99136,
     "bikes_available": null
   },
   {
-    "id": "36698",
-    "name": "Stadthafen",
-    "latitude": 51.5365245,
-    "longitude": 7.0727794,
+    "id": "36405",
+    "name": "Herten Mitte",
+    "latitude": 51.5948245,
+    "longitude": 7.1394145,
     "bikes_available": null
   },
   {
-    "id": "34267",
-    "name": "Dorfstraße",
-    "latitude": 51.3940551,
-    "longitude": 7.21577,
+    "id": "34269",
+    "name": "Weserstraße",
+    "latitude": 51.4371341,
+    "longitude": 7.032763,
     "bikes_available": null
   },
   {
-    "id": "34236",
-    "name": "Heinrich-Lersch-Str.",
-    "latitude": 51.4289148,
-    "longitude": 6.7843312,
+    "id": "34270",
+    "name": "Katernberger Markt",
+    "latitude": 51.4974171,
+    "longitude": 7.048187,
     "bikes_available": null
   },
   {
-    "id": "34143",
-    "name": "O-Werk",
-    "latitude": 51.4648661,
-    "longitude": 7.25824,
+    "id": "34229",
+    "name": "Wiesenviertel",
+    "latitude": 51.4376741,
+    "longitude": 7.333514,
     "bikes_available": null
   },
   {
-    "id": "36409",
-    "name": "Scherlebecker Straße",
-    "latitude": 51.6187206,
-    "longitude": 7.1424243,
+    "id": "36579",
+    "name": "Bf Wickede West",
+    "latitude": 51.529389,
+    "longitude": 7.6083748,
     "bikes_available": null
   },
   {
-    "id": "36379",
-    "name": "Bahnhof Feldhausen",
-    "latitude": 51.614819,
-    "longitude": 6.973504,
+    "id": "34079",
+    "name": "Neidenburger Straße",
+    "latitude": 51.5729351,
+    "longitude": 7.033295,
     "bikes_available": null
   },
   {
-    "id": "34256",
-    "name": "Gelsenwasser",
-    "latitude": 51.5477101,
-    "longitude": 7.066955,
-    "bikes_available": null
-  },
-  {
-    "id": "34133",
-    "name": "Amtsplatz",
-    "latitude": 51.4917381,
-    "longitude": 7.195272,
-    "bikes_available": null
-  },
-  {
-    "id": "33884",
-    "name": "Rüttenscheider Stern",
-    "latitude": 51.4381931,
-    "longitude": 7.005667,
-    "bikes_available": null
-  },
-  {
-    "id": "33975",
-    "name": "Vereinstr.",
-    "latitude": 51.4565941,
-    "longitude": 7.006525,
+    "id": "33843",
+    "name": "Hügel / Regattahaus",
+    "latitude": 51.4032151,
+    "longitude": 7.007129,
     "bikes_available": null
   },
   {
@@ -819,20 +812,6 @@
     "bikes_available": null
   },
   {
-    "id": "36453",
-    "name": "Georgplatz",
-    "latitude": 51.6599968,
-    "longitude": 6.9543762,
-    "bikes_available": null
-  },
-  {
-    "id": "33869",
-    "name": "Stadtmitte / Leineweberstr.",
-    "latitude": 51.4268721,
-    "longitude": 6.880124,
-    "bikes_available": null
-  },
-  {
     "id": "33960",
     "name": "Max-Planck-Gymnasium",
     "latitude": 51.5794631,
@@ -840,38 +819,10 @@
     "bikes_available": null
   },
   {
-    "id": "36703",
-    "name": "Fürstinnenstraße",
-    "latitude": 51.5133028,
-    "longitude": 7.0714346,
-    "bikes_available": null
-  },
-  {
-    "id": "33889",
-    "name": "Buer Nordbahnhof",
-    "latitude": 51.5872101,
-    "longitude": 7.050219,
-    "bikes_available": null
-  },
-  {
-    "id": "36544",
-    "name": "Lilienthalstr./Javastr.",
-    "latitude": 51.4360155,
-    "longitude": 6.7258353,
-    "bikes_available": null
-  },
-  {
-    "id": "36511",
-    "name": "Pantrings Hof",
-    "latitude": 51.570417,
-    "longitude": 7.241306,
-    "bikes_available": null
-  },
-  {
-    "id": "33852",
-    "name": "Zoom-Erlebniswelt",
-    "latitude": 51.5417851,
-    "longitude": 7.110326,
+    "id": "34022",
+    "name": "RUB Campus Center",
+    "latitude": 51.4437871,
+    "longitude": 7.260326,
     "bikes_available": null
   },
   {
@@ -889,31 +840,10 @@
     "bikes_available": null
   },
   {
-    "id": "36582",
-    "name": "Wittichstr.",
-    "latitude": 51.5751058,
-    "longitude": 7.4630987,
-    "bikes_available": null
-  },
-  {
-    "id": "36719",
-    "name": "Rathaus Gladbeck",
-    "latitude": 51.572401,
-    "longitude": 6.988474,
-    "bikes_available": null
-  },
-  {
-    "id": "36938",
-    "name": "Engellaustraße",
-    "latitude": 51.5545529,
-    "longitude": 7.2945799,
-    "bikes_available": null
-  },
-  {
-    "id": "33839",
-    "name": "Uniklinikum",
-    "latitude": 51.4362101,
-    "longitude": 6.99136,
+    "id": "33993",
+    "name": "Uni-Center Ost",
+    "latitude": 51.4484811,
+    "longitude": 7.258865,
     "bikes_available": null
   },
   {
@@ -924,10 +854,10 @@
     "bikes_available": null
   },
   {
-    "id": "34270",
-    "name": "Katernberger Markt",
-    "latitude": 51.4974171,
-    "longitude": 7.048187,
+    "id": "33840",
+    "name": "Kettwig Brücke",
+    "latitude": 51.3613871,
+    "longitude": 6.937236,
     "bikes_available": null
   },
   {
@@ -945,6 +875,13 @@
     "bikes_available": null
   },
   {
+    "id": "33948",
+    "name": "Gemarkenplatz SLR",
+    "latitude": 51.4417711,
+    "longitude": 6.997787,
+    "bikes_available": null
+  },
+  {
     "id": "36454",
     "name": "Bochumer Str. Dorsten",
     "latitude": 51.6520089,
@@ -952,52 +889,24 @@
     "bikes_available": null
   },
   {
-    "id": "36728",
-    "name": "Rosenhügel",
-    "latitude": 51.543576,
-    "longitude": 7.018639,
+    "id": "34262",
+    "name": "Thingstraße/Im Welperfeld",
+    "latitude": 51.4115551,
+    "longitude": 7.202385,
     "bikes_available": null
   },
   {
-    "id": "36423",
-    "name": "Bahnhof Sythen",
-    "latitude": 51.7721389,
-    "longitude": 7.2258221,
+    "id": "34121",
+    "name": "Freibad Wolfssee",
+    "latitude": 51.3846316,
+    "longitude": 6.8005048,
     "bikes_available": null
   },
   {
-    "id": "33818",
-    "name": "Dellplatz",
-    "latitude": 51.4302316,
-    "longitude": 6.7618863,
-    "bikes_available": null
-  },
-  {
-    "id": "36450",
-    "name": "Busbahnhof Dorsten",
-    "latitude": 51.6585701,
-    "longitude": 6.9699877,
-    "bikes_available": null
-  },
-  {
-    "id": "33829",
-    "name": "Meiderich Bahnhof",
-    "latitude": 51.4676512,
-    "longitude": 6.779628,
-    "bikes_available": null
-  },
-  {
-    "id": "34159",
-    "name": "Riemke Markt",
-    "latitude": 51.5096671,
-    "longitude": 7.211528,
-    "bikes_available": null
-  },
-  {
-    "id": "34052",
-    "name": "Bocksbartstrasse/ Düsseldorfer Str.",
-    "latitude": 51.4259992,
-    "longitude": 6.7648365,
+    "id": "33887",
+    "name": "Essen Westbahnhof",
+    "latitude": 51.4537231,
+    "longitude": 6.980782,
     "bikes_available": null
   },
   {
@@ -1008,185 +917,10 @@
     "bikes_available": null
   },
   {
-    "id": "34126",
-    "name": "UDE Leimkugelstrasse",
-    "latitude": 51.4726961,
-    "longitude": 7.004685,
-    "bikes_available": null
-  },
-  {
-    "id": "33830",
-    "name": "Landschaftspark",
-    "latitude": 51.4804825,
-    "longitude": 6.7835941,
-    "bikes_available": null
-  },
-  {
-    "id": "34279",
-    "name": "Bäuminghausstr. 64-66 Be-MoVe Mobilpunkt",
-    "latitude": 51.4797081,
-    "longitude": 7.005266,
-    "bikes_available": null
-  },
-  {
-    "id": "36629",
-    "name": "Am Feldbrand",
-    "latitude": 51.431378,
-    "longitude": 7.1693635,
-    "bikes_available": null
-  },
-  {
-    "id": "36326",
-    "name": "Maxipark",
-    "latitude": 51.685854,
-    "longitude": 7.883841,
-    "bikes_available": null
-  },
-  {
-    "id": "34185",
-    "name": "Menzelstr. 24",
-    "latitude": 51.4406101,
-    "longitude": 6.986117,
-    "bikes_available": null
-  },
-  {
-    "id": "34020",
-    "name": "RUB Parkhaus West",
-    "latitude": 51.4431691,
-    "longitude": 7.25576,
-    "bikes_available": null
-  },
-  {
-    "id": "36562",
-    "name": "Bismarckplatz",
-    "latitude": 51.4503568,
-    "longitude": 6.7078205,
-    "bikes_available": null
-  },
-  {
-    "id": "36494",
-    "name": "Am Sportzentrum",
-    "latitude": 51.4808862,
-    "longitude": 6.6124596,
-    "bikes_available": null
-  },
-  {
-    "id": "36949",
-    "name": "Suderwicher Straße (Becklem)",
-    "latitude": 51.6077301,
-    "longitude": 7.307821,
-    "bikes_available": null
-  },
-  {
-    "id": "37159",
-    "name": "Ilse-Kibgis-Platz",
-    "latitude": 51.5311341,
-    "longitude": 7.0223483,
-    "bikes_available": null
-  },
-  {
-    "id": "36520",
-    "name": "Gymnasium Waldstraße",
-    "latitude": 51.3907789,
-    "longitude": 7.1894814,
-    "bikes_available": null
-  },
-  {
-    "id": "34266",
-    "name": "Raabestraße",
-    "latitude": 51.3929201,
-    "longitude": 7.182296,
-    "bikes_available": null
-  },
-  {
-    "id": "33817",
-    "name": "Technologiepark",
-    "latitude": 51.4933751,
-    "longitude": 7.407124,
-    "bikes_available": null
-  },
-  {
-    "id": "36909",
-    "name": "Zeche Recklinghausen II",
-    "latitude": 51.5646618,
-    "longitude": 7.1807889,
-    "bikes_available": null
-  },
-  {
-    "id": "33896",
-    "name": "Innenstadt Alt-OB/Bert-Brecht-Haus",
-    "latitude": 51.4702501,
-    "longitude": 6.851928,
-    "bikes_available": null
-  },
-  {
-    "id": "33877",
-    "name": "Kammerstr./Wildstr.",
-    "latitude": 51.4222318,
-    "longitude": 6.7916962,
-    "bikes_available": null
-  },
-  {
-    "id": "34050",
-    "name": "Technische Berufliche Schule 1",
-    "latitude": 51.4810996,
-    "longitude": 7.2248344,
-    "bikes_available": null
-  },
-  {
-    "id": "36579",
-    "name": "Bf Wickede West",
-    "latitude": 51.529389,
-    "longitude": 7.6083748,
-    "bikes_available": null
-  },
-  {
-    "id": "34245",
-    "name": "Dortmunder Straße",
-    "latitude": 51.6119811,
-    "longitude": 7.513998,
-    "bikes_available": null
-  },
-  {
-    "id": "36684",
-    "name": "Langehegge/ Breddenkampstraße",
-    "latitude": 51.6534375,
-    "longitude": 7.1151999,
-    "bikes_available": null
-  },
-  {
-    "id": "34102",
-    "name": "Blumenkampshof",
-    "latitude": 51.4428378,
-    "longitude": 6.727289,
-    "bikes_available": null
-  },
-  {
-    "id": "34177",
-    "name": "Sültenfuss",
-    "latitude": 51.4508801,
-    "longitude": 6.859346,
-    "bikes_available": null
-  },
-  {
-    "id": "33843",
-    "name": "Hügel / Regattahaus",
-    "latitude": 51.4032151,
-    "longitude": 7.007129,
-    "bikes_available": null
-  },
-  {
-    "id": "36649",
-    "name": "Werner Markt",
-    "latitude": 51.4878845,
-    "longitude": 7.306892,
-    "bikes_available": null
-  },
-  {
-    "id": "36578",
-    "name": "Adi-Preißler-Allee",
-    "latitude": 51.5368085,
-    "longitude": 7.5531127,
+    "id": "33869",
+    "name": "Stadtmitte / Leineweberstr.",
+    "latitude": 51.4268721,
+    "longitude": 6.880124,
     "bikes_available": null
   },
   {
@@ -1197,17 +931,10 @@
     "bikes_available": null
   },
   {
-    "id": "33780",
-    "name": "Bochum HBF",
-    "latitude": 51.4795007,
-    "longitude": 7.2222931,
-    "bikes_available": null
-  },
-  {
-    "id": "33878",
-    "name": "Schemkesweg",
-    "latitude": 51.4276413,
-    "longitude": 6.7851828,
+    "id": "36629",
+    "name": "Am Feldbrand",
+    "latitude": 51.431378,
+    "longitude": 7.1693635,
     "bikes_available": null
   },
   {
@@ -1218,31 +945,143 @@
     "bikes_available": null
   },
   {
-    "id": "36585",
-    "name": "Hacheney",
-    "latitude": 51.4763125,
-    "longitude": 7.4758799,
+    "id": "36562",
+    "name": "Bismarckplatz",
+    "latitude": 51.4503568,
+    "longitude": 6.7078205,
     "bikes_available": null
   },
   {
-    "id": "36915",
-    "name": "Ruhrfestspielhaus",
-    "latitude": 51.6216058,
-    "longitude": 7.1868216,
+    "id": "36969",
+    "name": "Mühlenstraße",
+    "latitude": 51.7437448,
+    "longitude": 7.1879023,
     "bikes_available": null
   },
   {
-    "id": "36365",
-    "name": "Bero-Zentrum",
-    "latitude": 51.4761891,
-    "longitude": 6.8420281,
+    "id": "36494",
+    "name": "Am Sportzentrum",
+    "latitude": 51.4808862,
+    "longitude": 6.6124596,
     "bikes_available": null
   },
   {
-    "id": "37356",
-    "name": "Essen West 2",
-    "latitude": 51.455067,
-    "longitude": 6.980507,
+    "id": "36420",
+    "name": "Rapen",
+    "latitude": 51.6460118,
+    "longitude": 7.2773293,
+    "bikes_available": null
+  },
+  {
+    "id": "36949",
+    "name": "Suderwicher Straße (Becklem)",
+    "latitude": 51.6077301,
+    "longitude": 7.307821,
+    "bikes_available": null
+  },
+  {
+    "id": "36520",
+    "name": "Gymnasium Waldstraße",
+    "latitude": 51.3907789,
+    "longitude": 7.1894814,
+    "bikes_available": null
+  },
+  {
+    "id": "33955",
+    "name": "Bismarckplatz",
+    "latitude": 51.4809021,
+    "longitude": 7.149782,
+    "bikes_available": null
+  },
+  {
+    "id": "36703",
+    "name": "Fürstinnenstraße",
+    "latitude": 51.5133028,
+    "longitude": 7.0714346,
+    "bikes_available": null
+  },
+  {
+    "id": "34044",
+    "name": "Bahnhof Schlenk",
+    "latitude": 51.4010637,
+    "longitude": 6.7720819,
+    "bikes_available": null
+  },
+  {
+    "id": "33705",
+    "name": "Essen Hauptbahnhof Nordausgang",
+    "latitude": 51.4520125,
+    "longitude": 7.0142371,
+    "bikes_available": null
+  },
+  {
+    "id": "34274",
+    "name": "Alte Ruhrorter Str./Duisport",
+    "latitude": 51.4491102,
+    "longitude": 6.7423707,
+    "bikes_available": null
+  },
+  {
+    "id": "33998",
+    "name": "RUB HZO West",
+    "latitude": 51.4444521,
+    "longitude": 7.262076,
+    "bikes_available": null
+  },
+  {
+    "id": "36409",
+    "name": "Scherlebecker Straße",
+    "latitude": 51.6187206,
+    "longitude": 7.1424243,
+    "bikes_available": null
+  },
+  {
+    "id": "36578",
+    "name": "Adi-Preißler-Allee",
+    "latitude": 51.5368085,
+    "longitude": 7.5531127,
+    "bikes_available": null
+  },
+  {
+    "id": "34257",
+    "name": "Berger See",
+    "latitude": 51.5642131,
+    "longitude": 7.058622,
+    "bikes_available": null
+  },
+  {
+    "id": "36572",
+    "name": "Bf Sölde",
+    "latitude": 51.4952858,
+    "longitude": 7.5879543,
+    "bikes_available": null
+  },
+  {
+    "id": "33829",
+    "name": "Meiderich Bahnhof",
+    "latitude": 51.4676512,
+    "longitude": 6.779628,
+    "bikes_available": null
+  },
+  {
+    "id": "34018",
+    "name": "Buscheyplatz",
+    "latitude": 51.4497581,
+    "longitude": 7.262644,
+    "bikes_available": null
+  },
+  {
+    "id": "33982",
+    "name": "Körne West/S-Bahnhof",
+    "latitude": 51.5107261,
+    "longitude": 7.50363,
+    "bikes_available": null
+  },
+  {
+    "id": "36707",
+    "name": "Surkampstraße",
+    "latitude": 51.5563761,
+    "longitude": 7.08097,
     "bikes_available": null
   },
   {
@@ -1260,13 +1099,6 @@
     "bikes_available": null
   },
   {
-    "id": "36272",
-    "name": "Moers Bahnhof",
-    "latitude": 51.4505388,
-    "longitude": 6.6408113,
-    "bikes_available": null
-  },
-  {
     "id": "36677",
     "name": "TechnoMarl",
     "latitude": 51.6594716,
@@ -1274,10 +1106,10 @@
     "bikes_available": null
   },
   {
-    "id": "33785",
-    "name": "Pferdemarkt",
-    "latitude": 51.5220821,
-    "longitude": 6.923651,
+    "id": "36915",
+    "name": "Ruhrfestspielhaus",
+    "latitude": 51.6216058,
+    "longitude": 7.1868216,
     "bikes_available": null
   },
   {
@@ -1288,45 +1120,10 @@
     "bikes_available": null
   },
   {
-    "id": "34034",
-    "name": "Oskar-Hoffmann-Str. / U35",
-    "latitude": 51.4733181,
-    "longitude": 7.22542,
-    "bikes_available": null
-  },
-  {
-    "id": "36525",
-    "name": "Auf dem Damm",
-    "latitude": 51.4656785,
-    "longitude": 6.7728775,
-    "bikes_available": null
-  },
-  {
-    "id": "34191",
-    "name": "Nördliche Innenstadt",
-    "latitude": 51.6172781,
-    "longitude": 7.525709,
-    "bikes_available": null
-  },
-  {
-    "id": "36497",
-    "name": "Universumplatz",
-    "latitude": 51.4643918,
-    "longitude": 6.6628464,
-    "bikes_available": null
-  },
-  {
     "id": "35133",
     "name": "Mühlenfeld",
     "latitude": 51.4338419,
     "longitude": 6.9153303,
-    "bikes_available": null
-  },
-  {
-    "id": "34175",
-    "name": "Lahariplatz",
-    "latitude": 51.4707991,
-    "longitude": 7.267362,
     "bikes_available": null
   },
   {
@@ -1337,101 +1134,10 @@
     "bikes_available": null
   },
   {
-    "id": "33949",
-    "name": "Steigenberger Hotel / Berswordtstr.",
-    "latitude": 51.4990391,
-    "longitude": 7.451472,
-    "bikes_available": null
-  },
-  {
-    "id": "33937",
-    "name": "Otto-Hahn-Str.",
-    "latitude": 51.4893271,
-    "longitude": 7.405724,
-    "bikes_available": null
-  },
-  {
-    "id": "34054",
-    "name": "Sumperkamp",
-    "latitude": 51.4491881,
-    "longitude": 7.26136,
-    "bikes_available": null
-  },
-  {
-    "id": "36558",
-    "name": "Johanniter-Krankenhaus",
-    "latitude": 51.4125193,
-    "longitude": 6.6972807,
-    "bikes_available": null
-  },
-  {
-    "id": "36535",
-    "name": "St.Anna-Krankenhaus/U79",
-    "latitude": 51.3644402,
-    "longitude": 6.752373,
-    "bikes_available": null
-  },
-  {
-    "id": "36625",
-    "name": "Königsallee / Markstr.",
-    "latitude": 51.4467598,
-    "longitude": 7.2270237,
-    "bikes_available": null
-  },
-  {
-    "id": "36568",
-    "name": "Aplerbeck Markt",
-    "latitude": 51.4920138,
-    "longitude": 7.5556733,
-    "bikes_available": null
-  },
-  {
-    "id": "36331",
-    "name": "Bürgeramt Rhynern",
-    "latitude": 51.629697,
-    "longitude": 7.853137,
-    "bikes_available": null
-  },
-  {
-    "id": "34066",
-    "name": "Rheinischer Platz",
-    "latitude": 51.4620561,
-    "longitude": 7.011901,
-    "bikes_available": null
-  },
-  {
-    "id": "36901",
-    "name": "Campus Blumenthal",
-    "latitude": 51.620169,
-    "longitude": 7.20696,
-    "bikes_available": null
-  },
-  {
-    "id": "33865",
-    "name": "Auf der Wenge / Sankt-Jörgen-Platz",
-    "latitude": 51.5130199,
-    "longitude": 7.17909,
-    "bikes_available": null
-  },
-  {
-    "id": "36724",
-    "name": "Josefkirche",
-    "latitude": 51.573088,
-    "longitude": 6.951436,
-    "bikes_available": null
-  },
-  {
-    "id": "36956",
-    "name": "Edeka Gronemann",
-    "latitude": 51.5474251,
-    "longitude": 7.3179157,
-    "bikes_available": null
-  },
-  {
-    "id": "36457",
-    "name": "Zechengelände",
-    "latitude": 51.6728116,
-    "longitude": 6.9843732,
+    "id": "33929",
+    "name": "Hainallee / Südbad",
+    "latitude": 51.5063121,
+    "longitude": 7.470531,
     "bikes_available": null
   },
   {
@@ -1442,10 +1148,94 @@
     "bikes_available": null
   },
   {
+    "id": "36423",
+    "name": "Bahnhof Sythen",
+    "latitude": 51.7721389,
+    "longitude": 7.2258221,
+    "bikes_available": null
+  },
+  {
+    "id": "34127",
+    "name": "Essener Straße",
+    "latitude": 51.4875091,
+    "longitude": 6.870205,
+    "bikes_available": null
+  },
+  {
+    "id": "36535",
+    "name": "St.Anna-Krankenhaus/U79",
+    "latitude": 51.3644402,
+    "longitude": 6.752373,
+    "bikes_available": null
+  },
+  {
+    "id": "36942",
+    "name": "Hauptbahnhof (Castrop-Rauxel)",
+    "latitude": 51.5729857,
+    "longitude": 7.3048211,
+    "bikes_available": null
+  },
+  {
+    "id": "34090",
+    "name": "Kleine Lenbachstraße",
+    "latitude": 51.4380071,
+    "longitude": 6.983702,
+    "bikes_available": null
+  },
+  {
+    "id": "34050",
+    "name": "Technische Berufliche Schule 1",
+    "latitude": 51.4810996,
+    "longitude": 7.2248344,
+    "bikes_available": null
+  },
+  {
+    "id": "34266",
+    "name": "Raabestraße",
+    "latitude": 51.3929201,
+    "longitude": 7.182296,
+    "bikes_available": null
+  },
+  {
+    "id": "36688",
+    "name": "Graf Bismarck",
+    "latitude": 51.5444954,
+    "longitude": 7.0928715,
+    "bikes_available": null
+  },
+  {
+    "id": "36901",
+    "name": "Campus Blumenthal",
+    "latitude": 51.620169,
+    "longitude": 7.20696,
+    "bikes_available": null
+  },
+  {
+    "id": "36568",
+    "name": "Aplerbeck Markt",
+    "latitude": 51.4920138,
+    "longitude": 7.5556733,
+    "bikes_available": null
+  },
+  {
+    "id": "36283",
+    "name": "Kirschenallee",
+    "latitude": 51.4563049,
+    "longitude": 6.6540746,
+    "bikes_available": null
+  },
+  {
     "id": "36678",
     "name": "Marktplatz Brassert",
     "latitude": 51.658883,
     "longitude": 7.0829508,
+    "bikes_available": null
+  },
+  {
+    "id": "34099",
+    "name": "FH-Dortmund Emil-Figge-Straße 42",
+    "latitude": 51.4936951,
+    "longitude": 7.420396,
     "bikes_available": null
   },
   {
@@ -1456,73 +1246,45 @@
     "bikes_available": null
   },
   {
-    "id": "36433",
-    "name": "Marktplatz Mitte",
-    "latitude": 51.5711347,
-    "longitude": 6.9948627,
+    "id": "33880",
+    "name": "Schloss Oberhausen",
+    "latitude": 51.4926731,
+    "longitude": 6.861165,
     "bikes_available": null
   },
   {
-    "id": "33849",
-    "name": "Am Kaiserbrunnen",
-    "latitude": 51.5129931,
-    "longitude": 7.483154,
+    "id": "34143",
+    "name": "O-Werk",
+    "latitude": 51.4648661,
+    "longitude": 7.25824,
     "bikes_available": null
   },
   {
-    "id": "34195",
-    "name": "HRW/Duisburger Straße",
-    "latitude": 51.4271231,
-    "longitude": 6.857829,
+    "id": "34058",
+    "name": "HS f. Gesundheit / Veranstaltungszentrum",
+    "latitude": 51.447749,
+    "longitude": 7.2465449,
     "bikes_available": null
   },
   {
-    "id": "33978",
-    "name": "Isenbergstr.",
-    "latitude": 51.4429781,
-    "longitude": 7.016305,
+    "id": "36917",
+    "name": "Schulstraße",
+    "latitude": 51.6092113,
+    "longitude": 7.2610226,
     "bikes_available": null
   },
   {
-    "id": "33955",
-    "name": "Bismarckplatz",
-    "latitude": 51.4809021,
-    "longitude": 7.149782,
+    "id": "36457",
+    "name": "Zechengelände",
+    "latitude": 51.6728116,
+    "longitude": 6.9843732,
     "bikes_available": null
   },
   {
-    "id": "36922",
-    "name": "Sachsenstraße",
-    "latitude": 51.6032231,
-    "longitude": 7.2732671,
-    "bikes_available": null
-  },
-  {
-    "id": "34085",
-    "name": "TU Dortmund Emil-Figge-Straße 50",
-    "latitude": 51.4939661,
-    "longitude": 7.418008,
-    "bikes_available": null
-  },
-  {
-    "id": "36944",
-    "name": "Wilhelmstraße Hangweg",
-    "latitude": 51.5562476,
-    "longitude": 7.3184417,
-    "bikes_available": null
-  },
-  {
-    "id": "33859",
-    "name": "HBF Osteingang",
-    "latitude": 51.4294286,
-    "longitude": 6.7773964,
-    "bikes_available": null
-  },
-  {
-    "id": "36961",
-    "name": "Schulte-im-Hofe Platz",
-    "latitude": 51.498165,
-    "longitude": 7.13331,
+    "id": "33994",
+    "name": "Lennershof",
+    "latitude": 51.4506591,
+    "longitude": 7.265415,
     "bikes_available": null
   },
   {
@@ -1533,17 +1295,17 @@
     "bikes_available": null
   },
   {
-    "id": "36655",
-    "name": "Wilhelm-Hopmann-Platz",
-    "latitude": 51.4254182,
-    "longitude": 7.1598025,
+    "id": "36909",
+    "name": "Zeche Recklinghausen II",
+    "latitude": 51.5646618,
+    "longitude": 7.1807889,
     "bikes_available": null
   },
   {
-    "id": "33925",
-    "name": "Phoenix See / Hörder Burg",
-    "latitude": 51.4912341,
-    "longitude": 7.503458,
+    "id": "36550",
+    "name": "Rheinhausen Ost Bf",
+    "latitude": 51.4014617,
+    "longitude": 6.7237254,
     "bikes_available": null
   },
   {
@@ -1554,10 +1316,10 @@
     "bikes_available": null
   },
   {
-    "id": "33815",
-    "name": "Westfalenhalle",
-    "latitude": 51.4967011,
-    "longitude": 7.459367,
+    "id": "36674",
+    "name": "Zentraler Betriebshof Stadt Marl",
+    "latitude": 51.6652689,
+    "longitude": 7.0834673,
     "bikes_available": null
   },
   {
@@ -1565,6 +1327,13 @@
     "name": "Parkplatz Schützenstraße / Hochstraße",
     "latitude": 51.520161,
     "longitude": 6.924547,
+    "bikes_available": null
+  },
+  {
+    "id": "36561",
+    "name": "Glückauf-Halle",
+    "latitude": 51.4520959,
+    "longitude": 6.6822134,
     "bikes_available": null
   },
   {
@@ -1582,24 +1351,10 @@
     "bikes_available": null
   },
   {
-    "id": "34029",
-    "name": "HBF Hamm",
-    "latitude": 51.6788561,
-    "longitude": 7.80916,
-    "bikes_available": null
-  },
-  {
-    "id": "34047",
-    "name": "EVAG-Betriebshof Schweriner Str.",
-    "latitude": 51.4408481,
-    "longitude": 6.96162,
-    "bikes_available": null
-  },
-  {
-    "id": "33881",
-    "name": "Rathaus Oberhausen",
-    "latitude": 51.4735606,
-    "longitude": 6.8598585,
+    "id": "34236",
+    "name": "Heinrich-Lersch-Str.",
+    "latitude": 51.4289148,
+    "longitude": 6.7843312,
     "bikes_available": null
   },
   {
@@ -1610,17 +1365,38 @@
     "bikes_available": null
   },
   {
+    "id": "34279",
+    "name": "Bäuminghausstr. 64-66 Be-MoVe Mobilpunkt",
+    "latitude": 51.4797081,
+    "longitude": 7.005266,
+    "bikes_available": null
+  },
+  {
+    "id": "36497",
+    "name": "Universumplatz",
+    "latitude": 51.4643918,
+    "longitude": 6.6628464,
+    "bikes_available": null
+  },
+  {
+    "id": "34221",
+    "name": "Zeche Zollverein A2",
+    "latitude": 51.4878681,
+    "longitude": 7.0438,
+    "bikes_available": null
+  },
+  {
+    "id": "36610",
+    "name": "Kirchderne",
+    "latitude": 51.5547369,
+    "longitude": 7.5123831,
+    "bikes_available": null
+  },
+  {
     "id": "33897",
     "name": "Königshardt Falkestr.",
     "latitude": 51.5474031,
     "longitude": 6.853312,
-    "bikes_available": null
-  },
-  {
-    "id": "36670",
-    "name": "Harkortschule",
-    "latitude": 51.6722142,
-    "longitude": 7.111519,
     "bikes_available": null
   },
   {
@@ -1631,17 +1407,24 @@
     "bikes_available": null
   },
   {
-    "id": "34253",
-    "name": "Revierpark Nienhausen",
-    "latitude": 51.5038021,
-    "longitude": 7.0659328,
+    "id": "34024",
+    "name": "RUB IC",
+    "latitude": 51.4461641,
+    "longitude": 7.264935,
     "bikes_available": null
   },
   {
-    "id": "36700",
-    "name": "Schaffrathstraße",
-    "latitude": 51.5607028,
-    "longitude": 7.0253335,
+    "id": "37159",
+    "name": "Ilse-Kibgis-Platz",
+    "latitude": 51.5311341,
+    "longitude": 7.0223483,
+    "bikes_available": null
+  },
+  {
+    "id": "36667",
+    "name": "Bürgerbad an der Loemühle",
+    "latitude": 51.6570953,
+    "longitude": 7.139267,
     "bikes_available": null
   },
   {
@@ -1652,45 +1435,10 @@
     "bikes_available": null
   },
   {
-    "id": "36707",
-    "name": "Surkampstraße",
-    "latitude": 51.5563761,
-    "longitude": 7.08097,
-    "bikes_available": null
-  },
-  {
-    "id": "36416",
-    "name": "Ewaldstraße",
-    "latitude": 51.5784662,
-    "longitude": 7.1444849,
-    "bikes_available": null
-  },
-  {
-    "id": "34026",
-    "name": "RUB MA",
-    "latitude": 51.4455641,
-    "longitude": 7.259006,
-    "bikes_available": null
-  },
-  {
-    "id": "36929",
-    "name": "Stadtgarten",
-    "latitude": 51.544946,
-    "longitude": 7.3136425,
-    "bikes_available": null
-  },
-  {
-    "id": "33988",
-    "name": "Wintgenstr.",
-    "latitude": 51.4394548,
-    "longitude": 6.7829029,
-    "bikes_available": null
-  },
-  {
-    "id": "33887",
-    "name": "Essen Westbahnhof",
-    "latitude": 51.4537231,
-    "longitude": 6.980782,
+    "id": "36911",
+    "name": "Kreishaus",
+    "latitude": 51.609183,
+    "longitude": 7.20416,
     "bikes_available": null
   },
   {
@@ -1701,17 +1449,10 @@
     "bikes_available": null
   },
   {
-    "id": "36332",
-    "name": "Lippepark",
-    "latitude": 51.663033,
-    "longitude": 7.749861,
-    "bikes_available": null
-  },
-  {
-    "id": "33828",
-    "name": "Yitzhak-Rabin-Platz",
-    "latitude": 51.4384771,
-    "longitude": 6.7645456,
+    "id": "34122",
+    "name": "Sternbuschweg/Koloniestr.",
+    "latitude": 51.4207876,
+    "longitude": 6.7841173,
     "bikes_available": null
   },
   {
@@ -1729,10 +1470,10 @@
     "bikes_available": null
   },
   {
-    "id": "34048",
-    "name": "Klarastraße",
-    "latitude": 51.4391731,
-    "longitude": 7.010677,
+    "id": "34159",
+    "name": "Riemke Markt",
+    "latitude": 51.5096671,
+    "longitude": 7.211528,
     "bikes_available": null
   },
   {
@@ -1750,24 +1491,17 @@
     "bikes_available": null
   },
   {
-    "id": "34127",
-    "name": "Essener Straße",
-    "latitude": 51.4875091,
-    "longitude": 6.870205,
+    "id": "36929",
+    "name": "Stadtgarten",
+    "latitude": 51.544946,
+    "longitude": 7.3136425,
     "bikes_available": null
   },
   {
-    "id": "33850",
-    "name": "Heinrich-König-Platz",
-    "latitude": 51.5099541,
-    "longitude": 7.094777,
-    "bikes_available": null
-  },
-  {
-    "id": "36947",
-    "name": "Parkbad Ickern",
-    "latitude": 51.5910573,
-    "longitude": 7.3266691,
+    "id": "35129",
+    "name": "Heßlerstraße",
+    "latitude": 51.5090117,
+    "longitude": 7.0075991,
     "bikes_available": null
   },
   {
@@ -1778,31 +1512,59 @@
     "bikes_available": null
   },
   {
-    "id": "33885",
-    "name": "Bredeney",
-    "latitude": 51.4101951,
-    "longitude": 6.992948,
+    "id": "36671",
+    "name": "Busbahnhof Marl",
+    "latitude": 51.6539117,
+    "longitude": 7.0993278,
     "bikes_available": null
   },
   {
-    "id": "34044",
-    "name": "Bahnhof Schlenk",
-    "latitude": 51.4010637,
-    "longitude": 6.7720819,
+    "id": "36945",
+    "name": "Wilhelmstraße (Sparkasse)",
+    "latitude": 51.5546295,
+    "longitude": 7.3126955,
     "bikes_available": null
   },
   {
-    "id": "34089",
-    "name": "Corneliastraße",
-    "latitude": 51.4398881,
-    "longitude": 7.016627,
+    "id": "34133",
+    "name": "Amtsplatz",
+    "latitude": 51.4917381,
+    "longitude": 7.195272,
     "bikes_available": null
   },
   {
-    "id": "34248",
-    "name": "Sparkasse Brambauer",
-    "latitude": 51.5977881,
-    "longitude": 7.452325,
+    "id": "36379",
+    "name": "Bahnhof Feldhausen",
+    "latitude": 51.614819,
+    "longitude": 6.973504,
+    "bikes_available": null
+  },
+  {
+    "id": "37156",
+    "name": "UDE Sportcampus",
+    "latitude": 51.4746772,
+    "longitude": 7.0077093,
+    "bikes_available": null
+  },
+  {
+    "id": "36590",
+    "name": "Revierpark Wischlingen",
+    "latitude": 51.5188402,
+    "longitude": 7.4068125,
+    "bikes_available": null
+  },
+  {
+    "id": "33817",
+    "name": "Technologiepark",
+    "latitude": 51.4933751,
+    "longitude": 7.407124,
+    "bikes_available": null
+  },
+  {
+    "id": "34109",
+    "name": "Marten S-Bahnhof",
+    "latitude": 51.5088761,
+    "longitude": 7.389598,
     "bikes_available": null
   },
   {
@@ -1813,6 +1575,13 @@
     "bikes_available": null
   },
   {
+    "id": "33782",
+    "name": "Schauspielhaus",
+    "latitude": 51.4729056,
+    "longitude": 7.2167725,
+    "bikes_available": null
+  },
+  {
     "id": "36345",
     "name": "Tierpark Hamm",
     "latitude": 51.664197,
@@ -1820,38 +1589,45 @@
     "bikes_available": null
   },
   {
-    "id": "36587",
-    "name": "Grotenbachstr.",
-    "latitude": 51.4681602,
-    "longitude": 7.4335519,
+    "id": "34059",
+    "name": "Hochschule für Gesundheit",
+    "latitude": 51.4470601,
+    "longitude": 7.24485,
     "bikes_available": null
   },
   {
-    "id": "34221",
-    "name": "Zeche Zollverein A2",
-    "latitude": 51.4878681,
-    "longitude": 7.0438,
+    "id": "34111",
+    "name": "Am Gardenkamp",
+    "latitude": 51.4813551,
+    "longitude": 7.4147348,
     "bikes_available": null
   },
   {
-    "id": "34262",
-    "name": "Thingstraße/Im Welperfeld",
-    "latitude": 51.4115551,
-    "longitude": 7.202385,
+    "id": "33943",
+    "name": "Heiliger Weg / Kronprinzenstr.",
+    "latitude": 51.5107821,
+    "longitude": 7.474034,
     "bikes_available": null
   },
   {
-    "id": "33893",
-    "name": "Schmachtendorf Mitte",
-    "latitude": 51.5412511,
-    "longitude": 6.818733,
+    "id": "36368",
+    "name": "Grenzstr.",
+    "latitude": 51.4650265,
+    "longitude": 6.8486795,
     "bikes_available": null
   },
   {
-    "id": "36730",
-    "name": "Marktplatz Zweckel",
-    "latitude": 51.595706,
-    "longitude": 6.987313,
+    "id": "33881",
+    "name": "Rathaus Oberhausen",
+    "latitude": 51.4735606,
+    "longitude": 6.8598585,
+    "bikes_available": null
+  },
+  {
+    "id": "33921",
+    "name": "Universität/AStA",
+    "latitude": 51.4626741,
+    "longitude": 7.0033,
     "bikes_available": null
   },
   {
@@ -1883,10 +1659,24 @@
     "bikes_available": null
   },
   {
-    "id": "34004",
-    "name": "RUB Fakultät für Sportwissenschaft",
-    "latitude": 51.4480161,
-    "longitude": 7.245559,
+    "id": "33783",
+    "name": "Bermuda 3Eck / Konrad-Adenauer-Platz",
+    "latitude": 51.4752991,
+    "longitude": 7.215754,
+    "bikes_available": null
+  },
+  {
+    "id": "34052",
+    "name": "Bocksbartstrasse/ Düsseldorfer Str.",
+    "latitude": 51.4259992,
+    "longitude": 6.7648365,
+    "bikes_available": null
+  },
+  {
+    "id": "33937",
+    "name": "Otto-Hahn-Str.",
+    "latitude": 51.4893271,
+    "longitude": 7.405724,
     "bikes_available": null
   },
   {
@@ -1901,6 +1691,20 @@
     "name": "Gertrudisplatz",
     "latitude": 51.5910311,
     "longitude": 7.2120268,
+    "bikes_available": null
+  },
+  {
+    "id": "34003",
+    "name": "RUB CASPO / Botanischer Garten",
+    "latitude": 51.4425121,
+    "longitude": 7.263026,
+    "bikes_available": null
+  },
+  {
+    "id": "36418",
+    "name": "Hünenenplatz",
+    "latitude": 51.6492792,
+    "longitude": 7.2537429,
     "bikes_available": null
   },
   {
@@ -1925,10 +1729,10 @@
     "bikes_available": null
   },
   {
-    "id": "33998",
-    "name": "RUB HZO West",
-    "latitude": 51.4444521,
-    "longitude": 7.262076,
+    "id": "36455",
+    "name": "Mercaden",
+    "latitude": 51.6631133,
+    "longitude": 6.965181,
     "bikes_available": null
   },
   {
@@ -1946,10 +1750,10 @@
     "bikes_available": null
   },
   {
-    "id": "36281",
-    "name": "Bürostandort VfL",
-    "latitude": 51.4887282,
-    "longitude": 7.2413945,
+    "id": "34193",
+    "name": "Südliche Innenstadt",
+    "latitude": 51.6107811,
+    "longitude": 7.523826,
     "bikes_available": null
   },
   {
@@ -1960,31 +1764,10 @@
     "bikes_available": null
   },
   {
-    "id": "34059",
-    "name": "Hochschule für Gesundheit",
-    "latitude": 51.4470601,
-    "longitude": 7.24485,
-    "bikes_available": null
-  },
-  {
-    "id": "34022",
-    "name": "RUB Campus Center",
-    "latitude": 51.4437871,
-    "longitude": 7.260326,
-    "bikes_available": null
-  },
-  {
-    "id": "33872",
-    "name": "Styrum Bahnhof",
-    "latitude": 51.4486451,
-    "longitude": 6.852497,
-    "bikes_available": null
-  },
-  {
-    "id": "33976",
-    "name": "Mobilstation Parkfriedhof",
-    "latitude": 51.4475897,
-    "longitude": 7.0436475,
+    "id": "34117",
+    "name": "Schützenbahn",
+    "latitude": 51.4619229,
+    "longitude": 7.0162436,
     "bikes_available": null
   },
   {
@@ -2009,87 +1792,17 @@
     "bikes_available": null
   },
   {
-    "id": "36945",
-    "name": "Wilhelmstraße (Sparkasse)",
-    "latitude": 51.5547066,
-    "longitude": 7.3127065,
+    "id": "34185",
+    "name": "Menzelstr. 24",
+    "latitude": 51.4406101,
+    "longitude": 6.986117,
     "bikes_available": null
   },
   {
-    "id": "36951",
-    "name": "Neuroder Platz",
-    "latitude": 51.5419546,
-    "longitude": 7.3330579,
-    "bikes_available": null
-  },
-  {
-    "id": "34084",
-    "name": "Virchowstraße/Lehrzentrum",
-    "latitude": 51.4327881,
-    "longitude": 6.988797,
-    "bikes_available": null
-  },
-  {
-    "id": "36653",
-    "name": "U35 / Zeche Constantin",
-    "latitude": 51.5029634,
-    "longitude": 7.2129484,
-    "bikes_available": null
-  },
-  {
-    "id": "36515",
-    "name": "Holsterhausen/Bielefelder Straße",
-    "latitude": 51.53125,
-    "longitude": 7.187667,
-    "bikes_available": null
-  },
-  {
-    "id": "34063",
-    "name": "AKAFÖ Q-West",
-    "latitude": 51.4442281,
-    "longitude": 7.259157,
-    "bikes_available": null
-  },
-  {
-    "id": "36675",
-    "name": "Haltestelle Bergwerk Auguste Victorias 3/7",
-    "latitude": 51.6868194,
-    "longitude": 7.115873,
-    "bikes_available": null
-  },
-  {
-    "id": "36407",
-    "name": "Josefstraße",
-    "latitude": 51.6022321,
-    "longitude": 7.1529314,
-    "bikes_available": null
-  },
-  {
-    "id": "36718",
-    "name": "Schloss Wittringen",
-    "latitude": 51.560594,
-    "longitude": 6.981043,
-    "bikes_available": null
-  },
-  {
-    "id": "36398",
-    "name": "Geschäftsbereich Dortmunder Str.",
-    "latitude": 51.6231124,
-    "longitude": 7.4114984,
-    "bikes_available": null
-  },
-  {
-    "id": "36425",
-    "name": "Stadtmühlenbucht",
-    "latitude": 51.7539908,
-    "longitude": 7.2084089,
-    "bikes_available": null
-  },
-  {
-    "id": "36327",
-    "name": "Wiescherhöfener Markt",
-    "latitude": 51.6466299,
-    "longitude": 7.7590688,
+    "id": "36332",
+    "name": "Lippepark",
+    "latitude": 51.663033,
+    "longitude": 7.749861,
     "bikes_available": null
   },
   {
@@ -2100,10 +1813,80 @@
     "bikes_available": null
   },
   {
-    "id": "36687",
-    "name": "Bismarckstraße",
-    "latitude": 51.5242152,
-    "longitude": 7.1022101,
+    "id": "36653",
+    "name": "U35 / Zeche Constantin",
+    "latitude": 51.5029634,
+    "longitude": 7.2129484,
+    "bikes_available": null
+  },
+  {
+    "id": "36655",
+    "name": "Wilhelm-Hopmann-Platz",
+    "latitude": 51.4254182,
+    "longitude": 7.1598025,
+    "bikes_available": null
+  },
+  {
+    "id": "36515",
+    "name": "Holsterhausen/Bielefelder Straße",
+    "latitude": 51.53125,
+    "longitude": 7.187667,
+    "bikes_available": null
+  },
+  {
+    "id": "36675",
+    "name": "Haltestelle Bergwerk Auguste Victorias 3/7",
+    "latitude": 51.6868194,
+    "longitude": 7.115873,
+    "bikes_available": null
+  },
+  {
+    "id": "36331",
+    "name": "Bürgeramt Rhynern",
+    "latitude": 51.629697,
+    "longitude": 7.853137,
+    "bikes_available": null
+  },
+  {
+    "id": "36407",
+    "name": "Josefstraße",
+    "latitude": 51.6022321,
+    "longitude": 7.1529314,
+    "bikes_available": null
+  },
+  {
+    "id": "33815",
+    "name": "Westfalenhalle",
+    "latitude": 51.4967011,
+    "longitude": 7.459367,
+    "bikes_available": null
+  },
+  {
+    "id": "36718",
+    "name": "Schloss Wittringen",
+    "latitude": 51.560594,
+    "longitude": 6.981043,
+    "bikes_available": null
+  },
+  {
+    "id": "36425",
+    "name": "Stadtmühlenbucht",
+    "latitude": 51.7539908,
+    "longitude": 7.2084089,
+    "bikes_available": null
+  },
+  {
+    "id": "36566",
+    "name": "Bissingheim Dorfplatz",
+    "latitude": 51.3922278,
+    "longitude": 6.8117633,
+    "bikes_available": null
+  },
+  {
+    "id": "36327",
+    "name": "Wiescherhöfener Markt",
+    "latitude": 51.6466299,
+    "longitude": 7.7590688,
     "bikes_available": null
   },
   {
@@ -2111,6 +1894,27 @@
     "name": "Bahnhof Bockum-Hövel",
     "latitude": 51.704512,
     "longitude": 7.774421,
+    "bikes_available": null
+  },
+  {
+    "id": "34054",
+    "name": "Sumperkamp",
+    "latitude": 51.4491881,
+    "longitude": 7.26136,
+    "bikes_available": null
+  },
+  {
+    "id": "33794",
+    "name": "RWE Tower",
+    "latitude": 51.5167261,
+    "longitude": 7.461765,
+    "bikes_available": null
+  },
+  {
+    "id": "36525",
+    "name": "Auf dem Damm",
+    "latitude": 51.4656785,
+    "longitude": 6.7728775,
     "bikes_available": null
   },
   {
@@ -2128,20 +1932,6 @@
     "bikes_available": null
   },
   {
-    "id": "36287",
-    "name": "Königlicher Hof",
-    "latitude": 51.4511773,
-    "longitude": 6.6297677,
-    "bikes_available": null
-  },
-  {
-    "id": "34056",
-    "name": "AKAFÖ Erlenkamp",
-    "latitude": 51.4564861,
-    "longitude": 7.253352,
-    "bikes_available": null
-  },
-  {
     "id": "33962",
     "name": "Buschhausen Mitte",
     "latitude": 51.503065,
@@ -2149,17 +1939,17 @@
     "bikes_available": null
   },
   {
-    "id": "36424",
-    "name": "Jugendherberge",
-    "latitude": 51.7508954,
-    "longitude": 7.2457886,
+    "id": "34126",
+    "name": "UDE Leimkugelstrasse",
+    "latitude": 51.4726961,
+    "longitude": 7.004685,
     "bikes_available": null
   },
   {
-    "id": "34156",
-    "name": "Jahrhunderthaus",
-    "latitude": 51.4793061,
-    "longitude": 7.202972,
+    "id": "34129",
+    "name": "Niederfeldsee",
+    "latitude": 51.4657929,
+    "longitude": 6.9767932,
     "bikes_available": null
   },
   {
@@ -2174,20 +1964,6 @@
     "name": "Neumühler Str./ Mecklenburger Str.",
     "latitude": 51.5105346,
     "longitude": 6.8370347,
-    "bikes_available": null
-  },
-  {
-    "id": "33913",
-    "name": "Essen Borbeck Bahnhof",
-    "latitude": 51.4728831,
-    "longitude": 6.949319,
-    "bikes_available": null
-  },
-  {
-    "id": "34233",
-    "name": "Berliner Straße Be-MoVe Mobilpunkt",
-    "latitude": 51.4479691,
-    "longitude": 6.973464,
     "bikes_available": null
   },
   {
@@ -2212,10 +1988,24 @@
     "bikes_available": null
   },
   {
+    "id": "34063",
+    "name": "AKAFÖ Q-West",
+    "latitude": 51.4442281,
+    "longitude": 7.259157,
+    "bikes_available": null
+  },
+  {
     "id": "36393",
     "name": "Heidhof",
     "latitude": 51.595527,
     "longitude": 6.86913,
+    "bikes_available": null
+  },
+  {
+    "id": "34053",
+    "name": "HSHL Campus Hamm",
+    "latitude": 51.6825641,
+    "longitude": 7.840092,
     "bikes_available": null
   },
   {
@@ -2247,20 +2037,6 @@
     "bikes_available": null
   },
   {
-    "id": "37047",
-    "name": "Salzlager",
-    "latitude": 51.4883976,
-    "longitude": 7.0353795,
-    "bikes_available": null
-  },
-  {
-    "id": "36455",
-    "name": "Mercaden",
-    "latitude": 51.6631133,
-    "longitude": 6.965181,
-    "bikes_available": null
-  },
-  {
     "id": "36617",
     "name": "Weitmar-Mark Zentrum",
     "latitude": 51.4407203,
@@ -2268,17 +2044,10 @@
     "bikes_available": null
   },
   {
-    "id": "36954",
-    "name": "Recklinghauser Straße / Nordstraße",
-    "latitude": 51.5928555,
-    "longitude": 7.3163856,
-    "bikes_available": null
-  },
-  {
-    "id": "33848",
-    "name": "Helbingstraße / RVR / Emschergen.",
-    "latitude": 51.4465111,
-    "longitude": 7.019849,
+    "id": "34200",
+    "name": "Preußenbahnhof",
+    "latitude": 51.5883821,
+    "longitude": 7.540591,
     "bikes_available": null
   },
   {
@@ -2296,17 +2065,17 @@
     "bikes_available": null
   },
   {
-    "id": "37357",
-    "name": "Essen-Altenessen 1",
-    "latitude": 51.484573,
-    "longitude": 7.008769,
-    "bikes_available": null
-  },
-  {
     "id": "36509",
     "name": "Gewerbegebiet Friedrich der Große West",
     "latitude": 51.560583,
     "longitude": 7.246139,
+    "bikes_available": null
+  },
+  {
+    "id": "36633",
+    "name": "Theodor-Imberg-Str / Bf Präsident",
+    "latitude": 51.4880487,
+    "longitude": 7.2107481,
     "bikes_available": null
   },
   {
@@ -2317,10 +2086,17 @@
     "bikes_available": null
   },
   {
-    "id": "33942",
-    "name": "Gervinusstraße",
-    "latitude": 51.4495271,
-    "longitude": 6.972992,
+    "id": "34195",
+    "name": "HRW/Duisburger Straße",
+    "latitude": 51.4271231,
+    "longitude": 6.857829,
+    "bikes_available": null
+  },
+  {
+    "id": "34092",
+    "name": "Ruhrbahn Essen",
+    "latitude": 51.4371491,
+    "longitude": 7.001477,
     "bikes_available": null
   },
   {
@@ -2338,17 +2114,24 @@
     "bikes_available": null
   },
   {
+    "id": "36281",
+    "name": "Bürostandort VfL",
+    "latitude": 51.4887282,
+    "longitude": 7.2413945,
+    "bikes_available": null
+  },
+  {
+    "id": "34056",
+    "name": "AKAFÖ Erlenkamp",
+    "latitude": 51.4564861,
+    "longitude": 7.253352,
+    "bikes_available": null
+  },
+  {
     "id": "34215",
     "name": "Heven",
     "latitude": 51.4416911,
     "longitude": 7.309337,
-    "bikes_available": null
-  },
-  {
-    "id": "34425",
-    "name": "Lünen Hauptbahnhof ",
-    "latitude": 51.6173485,
-    "longitude": 7.529506,
     "bikes_available": null
   },
   {
@@ -2359,10 +2142,10 @@
     "bikes_available": null
   },
   {
-    "id": "33876",
-    "name": "Schloss Broich / Stadthalle",
-    "latitude": 51.4277151,
-    "longitude": 6.873713,
+    "id": "34186",
+    "name": "Rüttenscheider Str. 38",
+    "latitude": 51.4406671,
+    "longitude": 7.006317,
     "bikes_available": null
   },
   {
@@ -2370,6 +2153,20 @@
     "name": "Castroper Hellweg / Am Geraden Weg",
     "latitude": 51.5238739,
     "longitude": 7.2825845,
+    "bikes_available": null
+  },
+  {
+    "id": "36511",
+    "name": "Pantrings Hof",
+    "latitude": 51.570417,
+    "longitude": 7.241306,
+    "bikes_available": null
+  },
+  {
+    "id": "36691",
+    "name": "Consol Park",
+    "latitude": 51.5305487,
+    "longitude": 7.1110321,
     "bikes_available": null
   },
   {
@@ -2387,10 +2184,10 @@
     "bikes_available": null
   },
   {
-    "id": "33863",
-    "name": "Uni/Walramsweg",
-    "latitude": 51.4272513,
-    "longitude": 6.7977608,
+    "id": "36287",
+    "name": "Königlicher Hof",
+    "latitude": 51.4511773,
+    "longitude": 6.6297677,
     "bikes_available": null
   },
   {
@@ -2398,6 +2195,13 @@
     "name": "Fritz-Bauer-Forum",
     "latitude": 51.4777645,
     "longitude": 7.2637141,
+    "bikes_available": null
+  },
+  {
+    "id": "33868",
+    "name": "Kaiserplatz",
+    "latitude": 51.4280431,
+    "longitude": 6.884463,
     "bikes_available": null
   },
   {
@@ -2422,10 +2226,31 @@
     "bikes_available": null
   },
   {
+    "id": "34204",
+    "name": "Neue Mitte / CentrO.",
+    "latitude": 51.489015,
+    "longitude": 6.8740953,
+    "bikes_available": null
+  },
+  {
+    "id": "33809",
+    "name": "Platz am Südwall",
+    "latitude": 51.5100411,
+    "longitude": 7.46756,
+    "bikes_available": null
+  },
+  {
     "id": "36608",
     "name": "Scharnhorst Zentrum",
     "latitude": 51.5525408,
     "longitude": 7.5426305,
+    "bikes_available": null
+  },
+  {
+    "id": "33939",
+    "name": "Lütgendortmund / Bus-Bahnhof",
+    "latitude": 51.4991061,
+    "longitude": 7.334661,
     "bikes_available": null
   },
   {
@@ -2436,24 +2261,24 @@
     "bikes_available": null
   },
   {
-    "id": "34117",
-    "name": "Schützenbahn",
-    "latitude": 51.4616681,
-    "longitude": 7.016337,
+    "id": "33995",
+    "name": "Uni-Center West / Hallenbad",
+    "latitude": 51.4480831,
+    "longitude": 7.255783,
     "bikes_available": null
   },
   {
-    "id": "34132",
-    "name": "Gesundheitscampus",
-    "latitude": 51.4471111,
-    "longitude": 7.251333,
+    "id": "34217",
+    "name": "Pferdebachstr./Ziegelstr.",
+    "latitude": 51.4484991,
+    "longitude": 7.347902,
     "bikes_available": null
   },
   {
-    "id": "34234",
-    "name": "Witteringstraße 64 Be-MoVe Mobilpunkt",
-    "latitude": 51.4412491,
-    "longitude": 7.011879,
+    "id": "34115",
+    "name": "Emil-Figge-Strasse 9",
+    "latitude": 51.4929471,
+    "longitude": 7.430127,
     "bikes_available": null
   },
   {
@@ -2464,17 +2289,24 @@
     "bikes_available": null
   },
   {
-    "id": "33969",
-    "name": "Uni/Mülheimer Str.",
-    "latitude": 51.4331295,
-    "longitude": 6.7999577,
+    "id": "33851",
+    "name": "Musiktheater",
+    "latitude": 51.5130961,
+    "longitude": 7.091866,
     "bikes_available": null
   },
   {
-    "id": "34074",
-    "name": "Preußenstraße",
-    "latitude": 51.5928441,
-    "longitude": 7.549448,
+    "id": "34047",
+    "name": "EVAG-Betriebshof Schweriner Str.",
+    "latitude": 51.4408481,
+    "longitude": 6.96162,
+    "bikes_available": null
+  },
+  {
+    "id": "33849",
+    "name": "Am Kaiserbrunnen",
+    "latitude": 51.5129931,
+    "longitude": 7.483154,
     "bikes_available": null
   },
   {
@@ -2499,6 +2331,13 @@
     "bikes_available": null
   },
   {
+    "id": "34034",
+    "name": "Oskar-Hoffmann-Str. / U35",
+    "latitude": 51.4733181,
+    "longitude": 7.22542,
+    "bikes_available": null
+  },
+  {
     "id": "37212",
     "name": "Knappensiedlung",
     "latitude": 51.4183189,
@@ -2506,10 +2345,10 @@
     "bikes_available": null
   },
   {
-    "id": "33806",
-    "name": "Platz von Netanya",
-    "latitude": 51.5151151,
-    "longitude": 7.464033,
+    "id": "33830",
+    "name": "Landschaftspark",
+    "latitude": 51.4804825,
+    "longitude": 6.7835941,
     "bikes_available": null
   },
   {
@@ -2527,10 +2366,24 @@
     "bikes_available": null
   },
   {
+    "id": "34124",
+    "name": "Brückenplatz",
+    "latitude": 51.4245875,
+    "longitude": 6.7547027,
+    "bikes_available": null
+  },
+  {
     "id": "33963",
     "name": "Marina / Sea Life",
     "latitude": 51.4935451,
     "longitude": 6.880848,
+    "bikes_available": null
+  },
+  {
+    "id": "36582",
+    "name": "Wittichstr.",
+    "latitude": 51.5751058,
+    "longitude": 7.4630987,
     "bikes_available": null
   },
   {
@@ -2548,10 +2401,10 @@
     "bikes_available": null
   },
   {
-    "id": "36576",
-    "name": "Bf Brackel",
-    "latitude": 51.5212075,
-    "longitude": 7.5478666,
+    "id": "36932",
+    "name": "Rathaus / Sportpark Castroper Holz",
+    "latitude": 51.5649956,
+    "longitude": 7.3084772,
     "bikes_available": null
   },
   {
@@ -2583,24 +2436,10 @@
     "bikes_available": null
   },
   {
-    "id": "34103",
-    "name": "Auf dem Backenberg",
-    "latitude": 51.4564641,
-    "longitude": 7.270649,
-    "bikes_available": null
-  },
-  {
-    "id": "33777",
-    "name": "Bergbaumuseum",
-    "latitude": 51.4890978,
-    "longitude": 7.2157699,
-    "bikes_available": null
-  },
-  {
-    "id": "33832",
-    "name": "Kopstadtplatz",
-    "latitude": 51.4584061,
-    "longitude": 7.011209,
+    "id": "33976",
+    "name": "Mobilstation Parkfriedhof",
+    "latitude": 51.4475897,
+    "longitude": 7.0436475,
     "bikes_available": null
   },
   {
@@ -2625,24 +2464,10 @@
     "bikes_available": null
   },
   {
-    "id": "33993",
-    "name": "Uni-Center Ost",
-    "latitude": 51.4484811,
-    "longitude": 7.258865,
-    "bikes_available": null
-  },
-  {
-    "id": "33921",
-    "name": "Universität/AStA",
-    "latitude": 51.4626741,
-    "longitude": 7.0033,
-    "bikes_available": null
-  },
-  {
-    "id": "34269",
-    "name": "Weserstraße",
-    "latitude": 51.4371341,
-    "longitude": 7.032763,
+    "id": "33777",
+    "name": "Bergbaumuseum",
+    "latitude": 51.4890978,
+    "longitude": 7.2157699,
     "bikes_available": null
   },
   {
@@ -2688,17 +2513,10 @@
     "bikes_available": null
   },
   {
-    "id": "33939",
-    "name": "Lütgendortmund / Bus-Bahnhof",
-    "latitude": 51.4991061,
-    "longitude": 7.334661,
-    "bikes_available": null
-  },
-  {
-    "id": "36669",
-    "name": "Haltestelle Pfarrkirche St.Josef",
-    "latitude": 51.6618073,
-    "longitude": 7.1159988,
+    "id": "34103",
+    "name": "Auf dem Backenberg",
+    "latitude": 51.4564641,
+    "longitude": 7.270649,
     "bikes_available": null
   },
   {
@@ -2706,6 +2524,20 @@
     "name": "Castroper Str. / Josephinenstr.",
     "latitude": 51.4932102,
     "longitude": 7.2490377,
+    "bikes_available": null
+  },
+  {
+    "id": "36922",
+    "name": "Sachsenstraße",
+    "latitude": 51.6032231,
+    "longitude": 7.2732671,
+    "bikes_available": null
+  },
+  {
+    "id": "35009",
+    "name": "Kirmesplatz",
+    "latitude": 51.4877742,
+    "longitude": 7.234219,
     "bikes_available": null
   },
   {
@@ -2723,24 +2555,10 @@
     "bikes_available": null
   },
   {
-    "id": "35131",
-    "name": "Alte Landstr.",
-    "latitude": 51.5287036,
-    "longitude": 7.0102101,
-    "bikes_available": null
-  },
-  {
     "id": "36601",
     "name": "Bert-Brecht-Gymnasium",
     "latitude": 51.519829,
     "longitude": 7.3606345,
-    "bikes_available": null
-  },
-  {
-    "id": "34037",
-    "name": "Lohring / 302/310",
-    "latitude": 51.4763681,
-    "longitude": 7.233505,
     "bikes_available": null
   },
   {
@@ -2758,17 +2576,17 @@
     "bikes_available": null
   },
   {
-    "id": "33989",
-    "name": "Sonnenwall BZA Mitte",
-    "latitude": 51.4314885,
-    "longitude": 6.7594499,
-    "bikes_available": null
-  },
-  {
     "id": "36636",
     "name": "Marktplatz Gerthe",
     "latitude": 51.5185535,
     "longitude": 7.2796104,
+    "bikes_available": null
+  },
+  {
+    "id": "33913",
+    "name": "Essen Borbeck Bahnhof",
+    "latitude": 51.4728831,
+    "longitude": 6.949319,
     "bikes_available": null
   },
   {
@@ -2779,10 +2597,17 @@
     "bikes_available": null
   },
   {
+    "id": "33818",
+    "name": "Dellplatz",
+    "latitude": 51.4302316,
+    "longitude": 6.7618863,
+    "bikes_available": null
+  },
+  {
     "id": "36374",
     "name": "Mellinghofer Str./ Alte Heid",
-    "latitude": 51.4770522,
-    "longitude": 6.8858,
+    "latitude": 51.476188,
+    "longitude": 6.8860045,
     "bikes_available": null
   },
   {
@@ -2790,13 +2615,6 @@
     "name": "Geschäftszentrum Nord, Rentfort",
     "latitude": 51.5803729,
     "longitude": 6.9626949,
-    "bikes_available": null
-  },
-  {
-    "id": "33907",
-    "name": "Speldorf-Betriebshof",
-    "latitude": 51.4290591,
-    "longitude": 6.840143,
     "bikes_available": null
   },
   {
@@ -2821,17 +2639,10 @@
     "bikes_available": null
   },
   {
-    "id": "34073",
-    "name": "Archäologie-Museum / Kreuzkirche",
-    "latitude": 51.5361571,
-    "longitude": 7.2263706,
-    "bikes_available": null
-  },
-  {
-    "id": "34230",
-    "name": "Marienhospital",
-    "latitude": 51.4447031,
-    "longitude": 7.336319,
+    "id": "34023",
+    "name": "RUB ID",
+    "latitude": 51.4467161,
+    "longitude": 7.266634,
     "bikes_available": null
   },
   {
@@ -2842,10 +2653,31 @@
     "bikes_available": null
   },
   {
+    "id": "33969",
+    "name": "Uni/Mülheimer Str.",
+    "latitude": 51.4331295,
+    "longitude": 6.7999577,
+    "bikes_available": null
+  },
+  {
+    "id": "36930",
+    "name": "Altstadt Marktplatz",
+    "latitude": 51.5478185,
+    "longitude": 7.3113286,
+    "bikes_available": null
+  },
+  {
     "id": "33842",
     "name": "Werden Bahnhof",
     "latitude": 51.3865821,
     "longitude": 6.99813,
+    "bikes_available": null
+  },
+  {
+    "id": "34252",
+    "name": "Eltingstraße",
+    "latitude": 51.4657081,
+    "longitude": 7.015358,
     "bikes_available": null
   },
   {
@@ -2863,17 +2695,17 @@
     "bikes_available": null
   },
   {
-    "id": "34010",
-    "name": "AKAFÖ Wodanstraße",
-    "latitude": 51.5658981,
-    "longitude": 7.080963,
-    "bikes_available": null
-  },
-  {
     "id": "36401",
     "name": "LWL Industriemuseum",
     "latitude": 51.6159359,
     "longitude": 7.3264253,
+    "bikes_available": null
+  },
+  {
+    "id": "34064",
+    "name": "MWB / Friedrich-Ebert-Straße",
+    "latitude": 51.4280391,
+    "longitude": 6.879383,
     "bikes_available": null
   },
   {
@@ -2884,13 +2716,6 @@
     "bikes_available": null
   },
   {
-    "id": "34200",
-    "name": "Preußenbahnhof",
-    "latitude": 51.5883821,
-    "longitude": 7.540591,
-    "bikes_available": null
-  },
-  {
     "id": "36621",
     "name": "Eppendorf Zentrum",
     "latitude": 51.4570657,
@@ -2898,10 +2723,10 @@
     "bikes_available": null
   },
   {
-    "id": "34082",
-    "name": "Spar- und Bauverein Uhlandblock",
-    "latitude": 51.5295351,
-    "longitude": 7.453988,
+    "id": "34134",
+    "name": "Bürgerplatz Bochum",
+    "latitude": 51.492239,
+    "longitude": 7.2089209,
     "bikes_available": null
   },
   {
@@ -2919,24 +2744,38 @@
     "bikes_available": null
   },
   {
-    "id": "33934",
-    "name": "Ritterhausstr.",
-    "latitude": 51.5093431,
-    "longitude": 7.446789,
-    "bikes_available": null
-  },
-  {
-    "id": "33943",
-    "name": "Heiliger Weg / Kronprinzenstr.",
-    "latitude": 51.5107821,
-    "longitude": 7.474034,
-    "bikes_available": null
-  },
-  {
     "id": "36897",
     "name": "Stadthafen",
     "latitude": 51.5605365,
     "longitude": 7.2099067,
+    "bikes_available": null
+  },
+  {
+    "id": "34065",
+    "name": "Westviertel",
+    "latitude": 51.4581161,
+    "longitude": 7.000252,
+    "bikes_available": null
+  },
+  {
+    "id": "36958",
+    "name": "Melanchthonplatz",
+    "latitude": 51.520914,
+    "longitude": 7.0571,
+    "bikes_available": null
+  },
+  {
+    "id": "33798",
+    "name": "Hansastr.",
+    "latitude": 51.5126091,
+    "longitude": 7.463483,
+    "bikes_available": null
+  },
+  {
+    "id": "34073",
+    "name": "Archäologie-Museum / Kreuzkirche",
+    "latitude": 51.5361571,
+    "longitude": 7.2263706,
     "bikes_available": null
   },
   {
@@ -2954,17 +2793,24 @@
     "bikes_available": null
   },
   {
-    "id": "34068",
-    "name": "Herne Bahnhof",
-    "latitude": 51.5441801,
-    "longitude": 7.218114,
-    "bikes_available": null
-  },
-  {
     "id": "33854",
     "name": "Schloss Horst",
     "latitude": 51.5365561,
     "longitude": 7.025644,
+    "bikes_available": null
+  },
+  {
+    "id": "34082",
+    "name": "Spar- und Bauverein Uhlandblock",
+    "latitude": 51.5295351,
+    "longitude": 7.453988,
+    "bikes_available": null
+  },
+  {
+    "id": "34043",
+    "name": "Oberlandesgericht Hamm",
+    "latitude": 51.6791421,
+    "longitude": 7.826589,
     "bikes_available": null
   },
   {
@@ -2982,10 +2828,24 @@
     "bikes_available": null
   },
   {
+    "id": "33876",
+    "name": "Schloss Broich / Stadthalle",
+    "latitude": 51.4277151,
+    "longitude": 6.873713,
+    "bikes_available": null
+  },
+  {
     "id": "34075",
     "name": "Nortkirchenstraße/Wilo",
     "latitude": 51.4837231,
     "longitude": 7.4775803,
+    "bikes_available": null
+  },
+  {
+    "id": "34176",
+    "name": "Bodelschwinghplatz",
+    "latitude": 51.4953481,
+    "longitude": 7.189355,
     "bikes_available": null
   },
   {
@@ -3010,38 +2870,24 @@
     "bikes_available": null
   },
   {
-    "id": "33814",
-    "name": "Westfalenpark",
-    "latitude": 51.4961091,
-    "longitude": 7.47012,
+    "id": "36719",
+    "name": "Rathaus Gladbeck",
+    "latitude": 51.572401,
+    "longitude": 6.988474,
     "bikes_available": null
   },
   {
-    "id": "33790",
-    "name": "Wittener Str. / Wilhelmplatz",
-    "latitude": 51.5129091,
-    "longitude": 7.423314,
+    "id": "36706",
+    "name": "Leipziger Straße",
+    "latitude": 51.519152,
+    "longitude": 7.0988375,
     "bikes_available": null
   },
   {
-    "id": "33961",
-    "name": "Lirich Wickstraße",
-    "latitude": 51.4813361,
-    "longitude": 6.834687,
-    "bikes_available": null
-  },
-  {
-    "id": "33880",
-    "name": "Schloss Oberhausen",
-    "latitude": 51.4926731,
-    "longitude": 6.861165,
-    "bikes_available": null
-  },
-  {
-    "id": "33856",
-    "name": "Rathaus Buer",
-    "latitude": 51.5778491,
-    "longitude": 7.058315,
+    "id": "36365",
+    "name": "Bero-Zentrum",
+    "latitude": 51.4761891,
+    "longitude": 6.8420281,
     "bikes_available": null
   },
   {
@@ -3052,6 +2898,13 @@
     "bikes_available": null
   },
   {
+    "id": "34066",
+    "name": "Rheinischer Platz",
+    "latitude": 51.4620561,
+    "longitude": 7.011901,
+    "bikes_available": null
+  },
+  {
     "id": "36696",
     "name": "Im Brömm",
     "latitude": 51.5920486,
@@ -3059,10 +2912,10 @@
     "bikes_available": null
   },
   {
-    "id": "34271",
-    "name": "Isenbergstraße / Witteringstraße",
-    "latitude": 51.4415171,
-    "longitude": 7.016203,
+    "id": "34007",
+    "name": "Ruhr Congress Bochum",
+    "latitude": 51.4899247,
+    "longitude": 7.2328586,
     "bikes_available": null
   },
   {
@@ -3094,17 +2947,17 @@
     "bikes_available": null
   },
   {
-    "id": "34183",
-    "name": "Gemarkenstr. 50b",
-    "latitude": 51.4417821,
-    "longitude": 6.995932,
+    "id": "33819",
+    "name": "Landgerichtstr.",
+    "latitude": 51.4333743,
+    "longitude": 6.7684489,
     "bikes_available": null
   },
   {
-    "id": "36339",
-    "name": "Penny Hamm-Ost",
-    "latitude": 51.691473,
-    "longitude": 7.866727,
+    "id": "34106",
+    "name": "Immermannstr./Klinikzentrum",
+    "latitude": 51.5326851,
+    "longitude": 7.454631,
     "bikes_available": null
   },
   {
@@ -3115,24 +2968,10 @@
     "bikes_available": null
   },
   {
-    "id": "33836",
-    "name": "Möllerbrücke",
-    "latitude": 51.5074571,
-    "longitude": 7.451364,
-    "bikes_available": null
-  },
-  {
     "id": "34135",
     "name": "Freigrafendamm",
     "latitude": 51.4747541,
     "longitude": 7.245612,
-    "bikes_available": null
-  },
-  {
-    "id": "34216",
-    "name": "Pestalozziplatz",
-    "latitude": 51.4378911,
-    "longitude": 7.357558,
     "bikes_available": null
   },
   {
@@ -3143,24 +2982,24 @@
     "bikes_available": null
   },
   {
-    "id": "34065",
-    "name": "Westviertel",
-    "latitude": 51.4581161,
-    "longitude": 7.000252,
+    "id": "34074",
+    "name": "Preußenstraße",
+    "latitude": 51.5928441,
+    "longitude": 7.549448,
     "bikes_available": null
   },
   {
-    "id": "33915",
-    "name": "Altenessen Bahnhof",
-    "latitude": 51.4844901,
-    "longitude": 7.008773,
+    "id": "34191",
+    "name": "Nördliche Innenstadt",
+    "latitude": 51.6172781,
+    "longitude": 7.525709,
     "bikes_available": null
   },
   {
-    "id": "33844",
-    "name": "Universitätsstr.",
-    "latitude": 51.4636411,
-    "longitude": 7.009654,
+    "id": "33867",
+    "name": "Mülheim HBF Westeingang",
+    "latitude": 51.4298991,
+    "longitude": 6.886137,
     "bikes_available": null
   },
   {
@@ -3171,13 +3010,6 @@
     "bikes_available": null
   },
   {
-    "id": "34272",
-    "name": "Altenessen Mitte StadtLastenRad",
-    "latitude": 51.4949721,
-    "longitude": 7.007189,
-    "bikes_available": null
-  },
-  {
     "id": "36355",
     "name": "Eifeler Str.",
     "latitude": 51.5120638,
@@ -3185,10 +3017,10 @@
     "bikes_available": null
   },
   {
-    "id": "36598",
-    "name": "Gesamtschule Gartenstadt",
-    "latitude": 51.5000317,
-    "longitude": 7.5024436,
+    "id": "36546",
+    "name": "Lutherplatz",
+    "latitude": 51.4331699,
+    "longitude": 6.7898586,
     "bikes_available": null
   },
   {
@@ -3196,6 +3028,34 @@
     "name": "Altmarkt Alt-Marl",
     "latitude": 51.6478031,
     "longitude": 7.0827197,
+    "bikes_available": null
+  },
+  {
+    "id": "34256",
+    "name": "Gelsenwasser",
+    "latitude": 51.5477101,
+    "longitude": 7.066955,
+    "bikes_available": null
+  },
+  {
+    "id": "34060",
+    "name": "Mobilstation Kronprinzenstrasse",
+    "latitude": 51.4453551,
+    "longitude": 7.017753,
+    "bikes_available": null
+  },
+  {
+    "id": "33784",
+    "name": "AKAFÖ Kalwes",
+    "latitude": 51.4437141,
+    "longitude": 7.280826,
+    "bikes_available": null
+  },
+  {
+    "id": "33935",
+    "name": "Dortmund West/S-Bahnhof",
+    "latitude": 51.5090367,
+    "longitude": 7.4405055,
     "bikes_available": null
   },
   {
@@ -3215,15 +3075,15 @@
   {
     "id": "36428",
     "name": "Bahnhof Haltern am See",
-    "latitude": 51.7377454,
-    "longitude": 7.1832281,
+    "latitude": 51.7376056,
+    "longitude": 7.1828599,
     "bikes_available": null
   },
   {
-    "id": "33991",
-    "name": "Marktplatz Röhlinghausen",
-    "latitude": 51.5132403,
-    "longitude": 7.1546724,
+    "id": "33781",
+    "name": "Rathaus / Willy-Brandt-Platz",
+    "latitude": 51.4818439,
+    "longitude": 7.2150618,
     "bikes_available": null
   },
   {
@@ -3248,6 +3108,13 @@
     "bikes_available": null
   },
   {
+    "id": "33844",
+    "name": "Universitätsstr.",
+    "latitude": 51.4636411,
+    "longitude": 7.009654,
+    "bikes_available": null
+  },
+  {
     "id": "36338",
     "name": "Ahsepark",
     "latitude": 51.672637,
@@ -3259,6 +3126,13 @@
     "name": "Mobilstation Landgericht",
     "latitude": 51.4364737,
     "longitude": 6.9985951,
+    "bikes_available": null
+  },
+  {
+    "id": "36488",
+    "name": "Eisenstraße",
+    "latitude": 51.4646538,
+    "longitude": 6.6464775,
     "bikes_available": null
   },
   {
@@ -3276,17 +3150,17 @@
     "bikes_available": null
   },
   {
-    "id": "33819",
-    "name": "Landgerichtstr.",
-    "latitude": 51.4333743,
-    "longitude": 6.7684489,
+    "id": "33826",
+    "name": "Kuhtor",
+    "latitude": 51.4341642,
+    "longitude": 6.7626715,
     "bikes_available": null
   },
   {
-    "id": "36673",
-    "name": "Rundsporthalle Marl",
-    "latitude": 51.6597859,
-    "longitude": 7.0987421,
+    "id": "34120",
+    "name": "Uni/Forsthausweg",
+    "latitude": 51.4284108,
+    "longitude": 6.8004466,
     "bikes_available": null
   },
   {
@@ -3297,24 +3171,10 @@
     "bikes_available": null
   },
   {
-    "id": "36526",
-    "name": "Haltest.Landschaftspark Nord",
-    "latitude": 51.4796355,
-    "longitude": 6.7929385,
-    "bikes_available": null
-  },
-  {
     "id": "36953",
     "name": "Ickern-End / Agora",
     "latitude": 51.5964117,
     "longitude": 7.3531801,
-    "bikes_available": null
-  },
-  {
-    "id": "34013",
-    "name": "Nordstraße",
-    "latitude": 51.4474551,
-    "longitude": 6.911387,
     "bikes_available": null
   },
   {
@@ -3325,10 +3185,17 @@
     "bikes_available": null
   },
   {
-    "id": "36470",
-    "name": "Datteler Berg II",
-    "latitude": 51.6583122,
-    "longitude": 7.3337922,
+    "id": "34271",
+    "name": "Isenbergstraße / Witteringstraße",
+    "latitude": 51.4415171,
+    "longitude": 7.016203,
+    "bikes_available": null
+  },
+  {
+    "id": "34089",
+    "name": "Corneliastraße",
+    "latitude": 51.4398881,
+    "longitude": 7.016627,
     "bikes_available": null
   },
   {
@@ -3339,10 +3206,38 @@
     "bikes_available": null
   },
   {
+    "id": "34141",
+    "name": "Sternbuschweg/Flurstr.",
+    "latitude": 51.4293494,
+    "longitude": 6.7936303,
+    "bikes_available": null
+  },
+  {
+    "id": "36925",
+    "name": "Stuckenbusch",
+    "latitude": 51.592251,
+    "longitude": 7.178394,
+    "bikes_available": null
+  },
+  {
     "id": "35123",
     "name": "Rotthausen Bahnhof",
     "latitude": 51.4927763,
     "longitude": 7.0895769,
+    "bikes_available": null
+  },
+  {
+    "id": "36416",
+    "name": "Ewaldstraße",
+    "latitude": 51.5784662,
+    "longitude": 7.1444849,
+    "bikes_available": null
+  },
+  {
+    "id": "33872",
+    "name": "Styrum Bahnhof",
+    "latitude": 51.4486451,
+    "longitude": 6.852497,
     "bikes_available": null
   },
   {
@@ -3353,10 +3248,10 @@
     "bikes_available": null
   },
   {
-    "id": "34180",
-    "name": "Gewerbegebiet Friedrich der Große",
-    "latitude": 51.5623996,
-    "longitude": 7.2563443,
+    "id": "36346",
+    "name": "Flugplatz/Münsterstr.",
+    "latitude": 51.688229,
+    "longitude": 7.810882,
     "bikes_available": null
   },
   {
@@ -3381,10 +3276,17 @@
     "bikes_available": null
   },
   {
-    "id": "36595",
-    "name": "Uhlandstr./Haydenstr.",
-    "latitude": 51.5261892,
-    "longitude": 7.4570255,
+    "id": "34085",
+    "name": "TU Dortmund Emil-Figge-Straße 50",
+    "latitude": 51.4939661,
+    "longitude": 7.418008,
+    "bikes_available": null
+  },
+  {
+    "id": "33991",
+    "name": "Marktplatz Röhlinghausen",
+    "latitude": 51.5132403,
+    "longitude": 7.1546724,
     "bikes_available": null
   },
   {
@@ -3395,31 +3297,17 @@
     "bikes_available": null
   },
   {
-    "id": "33825",
-    "name": "Stadthaus (Duisburg)",
-    "latitude": 51.4346999,
-    "longitude": 6.7698113,
+    "id": "34020",
+    "name": "RUB Parkhaus West",
+    "latitude": 51.4431691,
+    "longitude": 7.25576,
     "bikes_available": null
   },
   {
-    "id": "34064",
-    "name": "MWB / Friedrich-Ebert-Straße",
-    "latitude": 51.4280391,
-    "longitude": 6.879383,
-    "bikes_available": null
-  },
-  {
-    "id": "33895",
-    "name": "Holten Bahnhof",
-    "latitude": 51.5338331,
-    "longitude": 6.8099587,
-    "bikes_available": null
-  },
-  {
-    "id": "36346",
-    "name": "Flugplatz/Münsterstr.",
-    "latitude": 51.688229,
-    "longitude": 7.810882,
+    "id": "34280",
+    "name": "Stankeitsr. 1 Be-MoVe Mobilpunkt",
+    "latitude": 51.4905221,
+    "longitude": 7.009882,
     "bikes_available": null
   },
   {
@@ -3458,10 +3346,17 @@
     "bikes_available": null
   },
   {
-    "id": "34060",
-    "name": "Mobilstation Kronprinzenstrasse",
-    "latitude": 51.4453551,
-    "longitude": 7.017753,
+    "id": "33936",
+    "name": "Vinckeplatz",
+    "latitude": 51.5032931,
+    "longitude": 7.455822,
+    "bikes_available": null
+  },
+  {
+    "id": "33860",
+    "name": "Heinrich-von-Kleist-Forum",
+    "latitude": 51.6788291,
+    "longitude": 7.811907,
     "bikes_available": null
   },
   {
@@ -3479,10 +3374,31 @@
     "bikes_available": null
   },
   {
+    "id": "34037",
+    "name": "Lohring / 302/310",
+    "latitude": 51.4763681,
+    "longitude": 7.233505,
+    "bikes_available": null
+  },
+  {
+    "id": "36398",
+    "name": "Geschäftsbereich Dortmunder Str.",
+    "latitude": 51.6231124,
+    "longitude": 7.4114984,
+    "bikes_available": null
+  },
+  {
     "id": "36729",
     "name": "Musikschule",
     "latitude": 51.577789,
     "longitude": 6.971254,
+    "bikes_available": null
+  },
+  {
+    "id": "36730",
+    "name": "Marktplatz Zweckel",
+    "latitude": 51.595706,
+    "longitude": 6.987313,
     "bikes_available": null
   },
   {
@@ -3493,17 +3409,17 @@
     "bikes_available": null
   },
   {
-    "id": "33938",
-    "name": "Germania/S-Bahnhof",
-    "latitude": 51.4979841,
-    "longitude": 7.361505,
+    "id": "34180",
+    "name": "Gewerbegebiet Friedrich der Große",
+    "latitude": 51.5623996,
+    "longitude": 7.2563443,
     "bikes_available": null
   },
   {
-    "id": "33820",
-    "name": "HBF Portsmouthplatz",
-    "latitude": 51.4308463,
-    "longitude": 6.7737288,
+    "id": "36598",
+    "name": "Gesamtschule Gartenstadt",
+    "latitude": 51.5000317,
+    "longitude": 7.5024436,
     "bikes_available": null
   },
   {
@@ -3521,6 +3437,13 @@
     "bikes_available": null
   },
   {
+    "id": "36684",
+    "name": "Langehegge/ Breddenkampstraße",
+    "latitude": 51.6534375,
+    "longitude": 7.1151999,
+    "bikes_available": null
+  },
+  {
     "id": "34039",
     "name": "Bochumer Fenster / Massenbergstr.",
     "latitude": 51.4804574,
@@ -3535,10 +3458,31 @@
     "bikes_available": null
   },
   {
+    "id": "33890",
+    "name": "Rathaus/Burgplatz",
+    "latitude": 51.4351845,
+    "longitude": 6.761689,
+    "bikes_available": null
+  },
+  {
+    "id": "33799",
+    "name": "Bergmann Kiosk",
+    "latitude": 51.5131131,
+    "longitude": 7.455742,
+    "bikes_available": null
+  },
+  {
     "id": "36465",
     "name": "Johannesquartier",
     "latitude": 51.657339,
     "longitude": 6.9751436,
+    "bikes_available": null
+  },
+  {
+    "id": "34156",
+    "name": "Jahrhunderthaus",
+    "latitude": 51.4793061,
+    "longitude": 7.202972,
     "bikes_available": null
   },
   {
@@ -3549,6 +3493,13 @@
     "bikes_available": null
   },
   {
+    "id": "34149",
+    "name": "Spar- und Bauverein Unionviertel",
+    "latitude": 51.5107391,
+    "longitude": 7.443023,
+    "bikes_available": null
+  },
+  {
     "id": "34036",
     "name": "Romanusplatz",
     "latitude": 51.4682981,
@@ -3556,10 +3507,10 @@
     "bikes_available": null
   },
   {
-    "id": "33867",
-    "name": "Mülheim HBF Westeingang",
-    "latitude": 51.4298991,
-    "longitude": 6.886137,
+    "id": "33931",
+    "name": "Kreuzstraße",
+    "latitude": 51.5023181,
+    "longitude": 7.450029,
     "bikes_available": null
   },
   {
@@ -3570,13 +3521,6 @@
     "bikes_available": null
   },
   {
-    "id": "33782",
-    "name": "Schauspielhaus",
-    "latitude": 51.4729056,
-    "longitude": 7.2167725,
-    "bikes_available": null
-  },
-  {
     "id": "34025",
     "name": "RUB Audimax / Mensa",
     "latitude": 51.4427932,
@@ -3584,17 +3528,10 @@
     "bikes_available": null
   },
   {
-    "id": "33935",
-    "name": "Dortmund West/S-Bahnhof",
-    "latitude": 51.5090367,
-    "longitude": 7.4405055,
-    "bikes_available": null
-  },
-  {
-    "id": "34223",
-    "name": "Aurubis",
-    "latitude": 51.6065391,
-    "longitude": 7.510482,
+    "id": "33850",
+    "name": "Heinrich-König-Platz",
+    "latitude": 51.5099541,
+    "longitude": 7.094777,
     "bikes_available": null
   },
   {
@@ -3605,17 +3542,17 @@
     "bikes_available": null
   },
   {
-    "id": "33948",
-    "name": "Gemarkenplatz SLR",
-    "latitude": 51.4417711,
-    "longitude": 6.997787,
+    "id": "33949",
+    "name": "Steigenberger Hotel / Berswordtstr.",
+    "latitude": 51.4990391,
+    "longitude": 7.451472,
     "bikes_available": null
   },
   {
-    "id": "34207",
-    "name": "Verkehrshof",
-    "latitude": 51.5949081,
-    "longitude": 7.441328,
+    "id": "33862",
+    "name": "HBF Verknüpfungshalle Ost",
+    "latitude": 51.4318917,
+    "longitude": 6.7783159,
     "bikes_available": null
   },
   {
@@ -3623,6 +3560,20 @@
     "name": "Bürgerzentrum",
     "latitude": 51.5847931,
     "longitude": 7.506624,
+    "bikes_available": null
+  },
+  {
+    "id": "34032",
+    "name": "I. Dellbrügge / Kettwiger Str.",
+    "latitude": 51.4545451,
+    "longitude": 7.013016,
+    "bikes_available": null
+  },
+  {
+    "id": "36544",
+    "name": "Lilienthalstr./Javastr.",
+    "latitude": 51.4360155,
+    "longitude": 6.7258353,
     "bikes_available": null
   },
   {
@@ -3654,10 +3605,10 @@
     "bikes_available": null
   },
   {
-    "id": "33822",
-    "name": "Hansegracht",
-    "latitude": 51.4405706,
-    "longitude": 6.7702128,
+    "id": "33836",
+    "name": "Möllerbrücke",
+    "latitude": 51.5074571,
+    "longitude": 7.451364,
     "bikes_available": null
   },
   {
@@ -3668,10 +3619,24 @@
     "bikes_available": null
   },
   {
-    "id": "33809",
-    "name": "Platz am Südwall",
-    "latitude": 51.5100411,
-    "longitude": 7.46756,
+    "id": "34187",
+    "name": "RWE AG",
+    "latitude": 51.4657361,
+    "longitude": 7.0136,
+    "bikes_available": null
+  },
+  {
+    "id": "36526",
+    "name": "Haltest.Landschaftspark Nord",
+    "latitude": 51.4796355,
+    "longitude": 6.7929385,
+    "bikes_available": null
+  },
+  {
+    "id": "34272",
+    "name": "Altenessen Mitte StadtLastenRad",
+    "latitude": 51.4949721,
+    "longitude": 7.007189,
     "bikes_available": null
   },
   {
@@ -3689,10 +3654,10 @@
     "bikes_available": null
   },
   {
-    "id": "34124",
-    "name": "Brückenplatz",
-    "latitude": 51.4245875,
-    "longitude": 6.7547027,
+    "id": "36339",
+    "name": "Penny Hamm-Ost",
+    "latitude": 51.691473,
+    "longitude": 7.866727,
     "bikes_available": null
   },
   {
@@ -3703,17 +3668,10 @@
     "bikes_available": null
   },
   {
-    "id": "34257",
-    "name": "Berger See",
-    "latitude": 51.5642131,
-    "longitude": 7.058622,
-    "bikes_available": null
-  },
-  {
-    "id": "33826",
-    "name": "Kuhtor",
-    "latitude": 51.4341642,
-    "longitude": 6.7626715,
+    "id": "33825",
+    "name": "Stadthaus (Duisburg)",
+    "latitude": 51.4346999,
+    "longitude": 6.7698113,
     "bikes_available": null
   },
   {
@@ -3724,10 +3682,24 @@
     "bikes_available": null
   },
   {
-    "id": "33838",
-    "name": "Saarlandstr. / Hohe Str.",
-    "latitude": 51.5052131,
-    "longitude": 7.459899,
+    "id": "33806",
+    "name": "Platz von Netanya",
+    "latitude": 51.5151151,
+    "longitude": 7.464033,
+    "bikes_available": null
+  },
+  {
+    "id": "33932",
+    "name": "Jugendhotel",
+    "latitude": 51.5175691,
+    "longitude": 7.46477,
+    "bikes_available": null
+  },
+  {
+    "id": "33934",
+    "name": "Ritterhausstr.",
+    "latitude": 51.5093431,
+    "longitude": 7.446789,
     "bikes_available": null
   },
   {
@@ -3745,17 +3717,17 @@
     "bikes_available": null
   },
   {
-    "id": "33799",
-    "name": "Bergmann Kiosk",
-    "latitude": 51.5131131,
-    "longitude": 7.455742,
+    "id": "34013",
+    "name": "Nordstraße",
+    "latitude": 51.4474551,
+    "longitude": 6.911387,
     "bikes_available": null
   },
   {
-    "id": "36633",
-    "name": "Theodor-Imberg-Str / Bf Präsident",
-    "latitude": 51.4880487,
-    "longitude": 7.2107481,
+    "id": "33941",
+    "name": "Frohnhauser Platz",
+    "latitude": 51.4470531,
+    "longitude": 6.9784,
     "bikes_available": null
   },
   {
@@ -3766,10 +3738,10 @@
     "bikes_available": null
   },
   {
-    "id": "36593",
-    "name": "Gneisenaustr./Feldherrenstr.",
-    "latitude": 51.5210469,
-    "longitude": 7.4487249,
+    "id": "33848",
+    "name": "Helbingstraße / RVR / Emschergen.",
+    "latitude": 51.4465111,
+    "longitude": 7.019849,
     "bikes_available": null
   },
   {
@@ -3794,6 +3766,13 @@
     "bikes_available": null
   },
   {
+    "id": "33975",
+    "name": "Vereinstr.",
+    "latitude": 51.4565941,
+    "longitude": 7.006525,
+    "bikes_available": null
+  },
+  {
     "id": "36567",
     "name": "Aplerbeck",
     "latitude": 51.4930056,
@@ -3801,24 +3780,10 @@
     "bikes_available": null
   },
   {
-    "id": "34090",
-    "name": "Kleine Lenbachstraße",
-    "latitude": 51.4380071,
-    "longitude": 6.983702,
-    "bikes_available": null
-  },
-  {
     "id": "36516",
     "name": "Holthausen/Am Knie",
     "latitude": 51.548639,
     "longitude": 7.278944,
-    "bikes_available": null
-  },
-  {
-    "id": "34235",
-    "name": "Cranachhöfen Be-MoVe Mobilpunkt",
-    "latitude": 51.4381341,
-    "longitude": 6.990594,
     "bikes_available": null
   },
   {
@@ -3850,6 +3815,34 @@
     "bikes_available": null
   },
   {
+    "id": "33780",
+    "name": "Bochum HBF",
+    "latitude": 51.4795007,
+    "longitude": 7.2222931,
+    "bikes_available": null
+  },
+  {
+    "id": "33865",
+    "name": "Auf der Wenge / Sankt-Jörgen-Platz",
+    "latitude": 51.5130199,
+    "longitude": 7.17909,
+    "bikes_available": null
+  },
+  {
+    "id": "33790",
+    "name": "Wittener Str. / Wilhelmplatz",
+    "latitude": 51.5129091,
+    "longitude": 7.423314,
+    "bikes_available": null
+  },
+  {
+    "id": "36695",
+    "name": "Rotthausen Stadtteilbüro",
+    "latitude": 51.4904959,
+    "longitude": 7.0839561,
+    "bikes_available": null
+  },
+  {
     "id": "36668",
     "name": "Marktplatz Hüls",
     "latitude": 51.6637829,
@@ -3871,10 +3864,31 @@
     "bikes_available": null
   },
   {
-    "id": "33920",
-    "name": "Priorstr. / Münsterstr.",
-    "latitude": 51.5222561,
-    "longitude": 7.464609,
+    "id": "33863",
+    "name": "Uni/Walramsweg",
+    "latitude": 51.4272513,
+    "longitude": 6.7977608,
+    "bikes_available": null
+  },
+  {
+    "id": "33828",
+    "name": "Yitzhak-Rabin-Platz",
+    "latitude": 51.4384771,
+    "longitude": 6.7645456,
+    "bikes_available": null
+  },
+  {
+    "id": "33833",
+    "name": "Viehofer Str. 41",
+    "latitude": 51.4613611,
+    "longitude": 7.013503,
+    "bikes_available": null
+  },
+  {
+    "id": "34017",
+    "name": "Jugendherberge/Stadion",
+    "latitude": 51.4106375,
+    "longitude": 6.777787,
     "bikes_available": null
   },
   {
@@ -3885,10 +3899,59 @@
     "bikes_available": null
   },
   {
+    "id": "33856",
+    "name": "Rathaus Buer",
+    "latitude": 51.5778491,
+    "longitude": 7.058315,
+    "bikes_available": null
+  },
+  {
+    "id": "33832",
+    "name": "Kopstadtplatz",
+    "latitude": 51.4584061,
+    "longitude": 7.011209,
+    "bikes_available": null
+  },
+  {
+    "id": "36593",
+    "name": "Gneisenaustr./Feldherrenstr.",
+    "latitude": 51.5210469,
+    "longitude": 7.4487249,
+    "bikes_available": null
+  },
+  {
+    "id": "36380",
+    "name": "Eloria Erlebnisfabrik",
+    "latitude": 51.518654,
+    "longitude": 6.958226,
+    "bikes_available": null
+  },
+  {
+    "id": "34040",
+    "name": "Waldring / U35",
+    "latitude": 51.4684391,
+    "longitude": 7.227046,
+    "bikes_available": null
+  },
+  {
+    "id": "36946",
+    "name": "Markt (Ickern)",
+    "latitude": 51.5921301,
+    "longitude": 7.3385984,
+    "bikes_available": null
+  },
+  {
     "id": "33900",
     "name": "Aktienstr.",
     "latitude": 51.4375041,
     "longitude": 6.888771,
+    "bikes_available": null
+  },
+  {
+    "id": "33895",
+    "name": "Holten Bahnhof",
+    "latitude": 51.5338331,
+    "longitude": 6.8099587,
     "bikes_available": null
   },
   {
@@ -3899,10 +3962,31 @@
     "bikes_available": null
   },
   {
-    "id": "34043",
-    "name": "Oberlandesgericht Hamm",
-    "latitude": 51.6791421,
-    "longitude": 7.826589,
+    "id": "37351",
+    "name": "FH Sonnenstraße",
+    "latitude": 51.50662,
+    "longitude": 7.455751,
+    "bikes_available": null
+  },
+  {
+    "id": "33942",
+    "name": "Gervinusstraße",
+    "latitude": 51.4495271,
+    "longitude": 6.972992,
+    "bikes_available": null
+  },
+  {
+    "id": "33847",
+    "name": "Borsigplatz / Oesterholzstr.",
+    "latitude": 51.5239511,
+    "longitude": 7.481904,
+    "bikes_available": null
+  },
+  {
+    "id": "36508",
+    "name": "Campus Moers",
+    "latitude": 51.4564865,
+    "longitude": 6.6237921,
     "bikes_available": null
   },
   {
@@ -3913,17 +3997,17 @@
     "bikes_available": null
   },
   {
-    "id": "34186",
-    "name": "Rüttenscheider Str. 38",
-    "latitude": 51.4406671,
-    "longitude": 7.006317,
-    "bikes_available": null
-  },
-  {
     "id": "33945",
     "name": "Phönix West",
     "latitude": 51.4858521,
     "longitude": 7.481278,
+    "bikes_available": null
+  },
+  {
+    "id": "34010",
+    "name": "AKAFÖ Wodanstraße",
+    "latitude": 51.5658981,
+    "longitude": 7.080963,
     "bikes_available": null
   },
   {
@@ -3934,10 +4018,17 @@
     "bikes_available": null
   },
   {
-    "id": "33834",
-    "name": "Philharmonie",
-    "latitude": 51.4453281,
-    "longitude": 7.00917,
+    "id": "33795",
+    "name": "Kuckelke",
+    "latitude": 51.5168311,
+    "longitude": 7.469189,
+    "bikes_available": null
+  },
+  {
+    "id": "34132",
+    "name": "Gesundheitscampus",
+    "latitude": 51.4471111,
+    "longitude": 7.251333,
     "bikes_available": null
   },
   {
@@ -3955,17 +4046,17 @@
     "bikes_available": null
   },
   {
-    "id": "36946",
-    "name": "Markt (Ickern)",
-    "latitude": 51.5921301,
-    "longitude": 7.3385984,
-    "bikes_available": null
-  },
-  {
     "id": "34192",
     "name": "Mitmach.RAUM",
     "latitude": 51.6149031,
     "longitude": 7.52261,
+    "bikes_available": null
+  },
+  {
+    "id": "33804",
+    "name": "Unionstr.",
+    "latitude": 51.5130691,
+    "longitude": 7.448886,
     "bikes_available": null
   },
   {
@@ -3976,17 +4067,17 @@
     "bikes_available": null
   },
   {
+    "id": "34183",
+    "name": "Gemarkenstr. 50b",
+    "latitude": 51.4417821,
+    "longitude": 6.995932,
+    "bikes_available": null
+  },
+  {
     "id": "34142",
     "name": "Essenberger Str./Javastr.",
     "latitude": 51.4330292,
     "longitude": 6.7273742,
-    "bikes_available": null
-  },
-  {
-    "id": "34028",
-    "name": "AKAFÖ Stiepeler Str.",
-    "latitude": 51.4520611,
-    "longitude": 7.243767,
     "bikes_available": null
   },
   {
@@ -3997,17 +4088,17 @@
     "bikes_available": null
   },
   {
-    "id": "33959",
-    "name": "Grillo-Gymnasium",
-    "latitude": 51.5127561,
-    "longitude": 7.099303,
-    "bikes_available": null
-  },
-  {
     "id": "36665",
     "name": "Radstation Marl-Sinsen",
     "latitude": 51.6681706,
     "longitude": 7.1733234,
+    "bikes_available": null
+  },
+  {
+    "id": "33827",
+    "name": "Harry-Epstein-Platz",
+    "latitude": 51.4315468,
+    "longitude": 6.7750973,
     "bikes_available": null
   },
   {
@@ -4018,17 +4109,24 @@
     "bikes_available": null
   },
   {
+    "id": "33831",
+    "name": "Dortmund HBF/Bahnhofsvorplatz",
+    "latitude": 51.5168345,
+    "longitude": 7.4594118,
+    "bikes_available": null
+  },
+  {
+    "id": "33978",
+    "name": "Isenbergstr.",
+    "latitude": 51.4429781,
+    "longitude": 7.016305,
+    "bikes_available": null
+  },
+  {
     "id": "33946",
     "name": "Versorgungsamt",
     "latitude": 51.4498281,
     "longitude": 7.027388,
-    "bikes_available": null
-  },
-  {
-    "id": "34069",
-    "name": "Wanne-Eickel Hbf",
-    "latitude": 51.5316241,
-    "longitude": 7.164626,
     "bikes_available": null
   },
   {
@@ -4043,6 +4141,13 @@
     "name": "Horstmarer See",
     "latitude": 51.5990851,
     "longitude": 7.547886,
+    "bikes_available": null
+  },
+  {
+    "id": "33925",
+    "name": "Phoenix See / Hörder Burg",
+    "latitude": 51.4912341,
+    "longitude": 7.503458,
     "bikes_available": null
   },
   {
@@ -4081,20 +4186,6 @@
     "bikes_available": null
   },
   {
-    "id": "36286",
-    "name": "Wilhelm-Müller-Straße",
-    "latitude": 51.4417949,
-    "longitude": 6.6453546,
-    "bikes_available": null
-  },
-  {
-    "id": "33795",
-    "name": "Kuckelke",
-    "latitude": 51.5168311,
-    "longitude": 7.469189,
-    "bikes_available": null
-  },
-  {
     "id": "36394",
     "name": "Sportpark Dieter-Renz-Halle",
     "latitude": 51.526645,
@@ -4109,6 +4200,13 @@
     "bikes_available": null
   },
   {
+    "id": "34201",
+    "name": "HBF Oberhausen",
+    "latitude": 51.4737424,
+    "longitude": 6.8536225,
+    "bikes_available": null
+  },
+  {
     "id": "36529",
     "name": "St.Johannes-Hospital",
     "latitude": 51.4895175,
@@ -4116,10 +4214,31 @@
     "bikes_available": null
   },
   {
+    "id": "37357",
+    "name": "Essen-Altenessen 1",
+    "latitude": 51.484573,
+    "longitude": 7.008769,
+    "bikes_available": null
+  },
+  {
+    "id": "34230",
+    "name": "Marienhospital",
+    "latitude": 51.4447031,
+    "longitude": 7.336319,
+    "bikes_available": null
+  },
+  {
     "id": "33810",
     "name": "Stadthaus (Dortmund)",
     "latitude": 51.5082451,
     "longitude": 7.468783,
+    "bikes_available": null
+  },
+  {
+    "id": "36272",
+    "name": "Moers Bahnhof",
+    "latitude": 51.4505388,
+    "longitude": 6.6408113,
     "bikes_available": null
   },
   {
@@ -4137,17 +4256,17 @@
     "bikes_available": null
   },
   {
-    "id": "37156",
-    "name": "UDE Sportcampus",
-    "latitude": 51.4746772,
-    "longitude": 7.0077093,
-    "bikes_available": null
-  },
-  {
     "id": "37209",
     "name": "Ardeystraße/Lutherpark",
     "latitude": 51.4427445,
     "longitude": 7.3403786,
+    "bikes_available": null
+  },
+  {
+    "id": "36673",
+    "name": "Rundsporthalle Marl",
+    "latitude": 51.6597859,
+    "longitude": 7.0987421,
     "bikes_available": null
   },
   {
@@ -4158,17 +4277,10 @@
     "bikes_available": null
   },
   {
-    "id": "34035",
-    "name": "Hustadt / Schattbachstr. / U35",
-    "latitude": 51.4521081,
-    "longitude": 7.273121,
-    "bikes_available": null
-  },
-  {
-    "id": "36546",
-    "name": "Lutherplatz",
-    "latitude": 51.4331699,
-    "longitude": 6.7898586,
+    "id": "36669",
+    "name": "Haltestelle Pfarrkirche St.Josef",
+    "latitude": 51.6618073,
+    "longitude": 7.1159988,
     "bikes_available": null
   },
   {
@@ -4179,6 +4291,13 @@
     "bikes_available": null
   },
   {
+    "id": "36286",
+    "name": "Wilhelm-Müller-Straße",
+    "latitude": 51.4417949,
+    "longitude": 6.6453546,
+    "bikes_available": null
+  },
+  {
     "id": "36335",
     "name": "Friedrich-List Berufskolleg",
     "latitude": 51.671925,
@@ -4186,17 +4305,31 @@
     "bikes_available": null
   },
   {
-    "id": "33862",
-    "name": "HBF Verknüpfungshalle Ost",
-    "latitude": 51.4318917,
-    "longitude": 6.7783159,
+    "id": "34035",
+    "name": "Hustadt / Schattbachstr. / U35",
+    "latitude": 51.4521081,
+    "longitude": 7.273121,
     "bikes_available": null
   },
   {
-    "id": "33807",
-    "name": "AKAFÖ Auf der Papenburg",
-    "latitude": 51.4544341,
-    "longitude": 7.259746,
+    "id": "34068",
+    "name": "Herne Bahnhof",
+    "latitude": 51.5441801,
+    "longitude": 7.218114,
+    "bikes_available": null
+  },
+  {
+    "id": "33820",
+    "name": "HBF Portsmouthplatz",
+    "latitude": 51.4308463,
+    "longitude": 6.7737288,
+    "bikes_available": null
+  },
+  {
+    "id": "33966",
+    "name": "Gelsenkirchen HBF Bahnhofsvorplatz",
+    "latitude": 51.5062751,
+    "longitude": 7.100644,
     "bikes_available": null
   },
   {
@@ -4207,10 +4340,10 @@
     "bikes_available": null
   },
   {
-    "id": "33931",
-    "name": "Kreuzstraße",
-    "latitude": 51.5023181,
-    "longitude": 7.450029,
+    "id": "34084",
+    "name": "Virchowstraße/Lehrzentrum",
+    "latitude": 51.4327881,
+    "longitude": 6.988797,
     "bikes_available": null
   },
   {
@@ -4221,31 +4354,38 @@
     "bikes_available": null
   },
   {
-    "id": "34108",
-    "name": "Hafen",
-    "latitude": 51.5242281,
-    "longitude": 7.444455,
+    "id": "34069",
+    "name": "Wanne-Eickel Hbf",
+    "latitude": 51.5316241,
+    "longitude": 7.164626,
     "bikes_available": null
   },
   {
-    "id": "33929",
-    "name": "Hainallee / Südbad",
-    "latitude": 51.5063121,
-    "longitude": 7.470531,
+    "id": "36450",
+    "name": "Busbahnhof Dorsten",
+    "latitude": 51.6585701,
+    "longitude": 6.9699877,
     "bikes_available": null
   },
   {
-    "id": "36613",
-    "name": "Kunstmuseum",
-    "latitude": 51.4869297,
-    "longitude": 7.2213158,
+    "id": "33907",
+    "name": "Speldorf-Betriebshof",
+    "latitude": 51.4290591,
+    "longitude": 6.840143,
     "bikes_available": null
   },
   {
-    "id": "33932",
-    "name": "Jugendhotel",
-    "latitude": 51.5175691,
-    "longitude": 7.46477,
+    "id": "34216",
+    "name": "Pestalozziplatz",
+    "latitude": 51.4378911,
+    "longitude": 7.357558,
+    "bikes_available": null
+  },
+  {
+    "id": "33959",
+    "name": "Grillo-Gymnasium",
+    "latitude": 51.5127561,
+    "longitude": 7.099303,
     "bikes_available": null
   },
   {
@@ -4256,6 +4396,13 @@
     "bikes_available": null
   },
   {
+    "id": "33877",
+    "name": "Kammerstr./Wildstr.",
+    "latitude": 51.4222318,
+    "longitude": 6.7916962,
+    "bikes_available": null
+  },
+  {
     "id": "36490",
     "name": "Cecilienstraße",
     "latitude": 51.4496719,
@@ -4263,10 +4410,17 @@
     "bikes_available": null
   },
   {
-    "id": "34213",
-    "name": "Marktstr. / Wörthstr.",
-    "latitude": 51.4686471,
-    "longitude": 6.855042,
+    "id": "34029",
+    "name": "HBF Hamm",
+    "latitude": 51.6788561,
+    "longitude": 7.80916,
+    "bikes_available": null
+  },
+  {
+    "id": "33961",
+    "name": "Lirich Wickstraße",
+    "latitude": 51.4813361,
+    "longitude": 6.834687,
     "bikes_available": null
   },
   {
@@ -4274,6 +4428,27 @@
     "name": "Zentrum Oberdahlhausen",
     "latitude": 51.4400228,
     "longitude": 7.1581413,
+    "bikes_available": null
+  },
+  {
+    "id": "34028",
+    "name": "AKAFÖ Stiepeler Str.",
+    "latitude": 51.4520611,
+    "longitude": 7.243767,
+    "bikes_available": null
+  },
+  {
+    "id": "33878",
+    "name": "Schemkesweg",
+    "latitude": 51.4276413,
+    "longitude": 6.7851828,
+    "bikes_available": null
+  },
+  {
+    "id": "36576",
+    "name": "Bf Brackel",
+    "latitude": 51.5212075,
+    "longitude": 7.5478666,
     "bikes_available": null
   },
   {
@@ -4291,17 +4466,17 @@
     "bikes_available": null
   },
   {
-    "id": "36570",
-    "name": "Pariser Bogen",
-    "latitude": 51.4993945,
-    "longitude": 7.5235134,
-    "bikes_available": null
-  },
-  {
     "id": "33970",
     "name": "Friedrichsplatz",
     "latitude": 51.4557651,
     "longitude": 6.7351153,
+    "bikes_available": null
+  },
+  {
+    "id": "34108",
+    "name": "Hafen",
+    "latitude": 51.5242281,
+    "longitude": 7.444455,
     "bikes_available": null
   },
   {
@@ -4312,17 +4487,10 @@
     "bikes_available": null
   },
   {
-    "id": "34187",
-    "name": "RWE AG",
-    "latitude": 51.4657361,
-    "longitude": 7.0136,
-    "bikes_available": null
-  },
-  {
-    "id": "36695",
-    "name": "Rotthausen Stadtteilbüro",
-    "latitude": 51.4904959,
-    "longitude": 7.0839561,
+    "id": "33989",
+    "name": "Sonnenwall BZA Mitte",
+    "latitude": 51.4314885,
+    "longitude": 6.7594499,
     "bikes_available": null
   },
   {
@@ -4333,10 +4501,31 @@
     "bikes_available": null
   },
   {
-    "id": "34109",
-    "name": "Marten S-Bahnhof",
-    "latitude": 51.5088761,
-    "longitude": 7.389598,
+    "id": "34104",
+    "name": "Rüschebrinkstrasse",
+    "latitude": 51.5209871,
+    "longitude": 7.520378,
+    "bikes_available": null
+  },
+  {
+    "id": "36951",
+    "name": "Neuroder Platz",
+    "latitude": 51.5419546,
+    "longitude": 7.3330579,
+    "bikes_available": null
+  },
+  {
+    "id": "33838",
+    "name": "Saarlandstr. / Hohe Str.",
+    "latitude": 51.5052131,
+    "longitude": 7.459899,
+    "bikes_available": null
+  },
+  {
+    "id": "33859",
+    "name": "HBF Osteingang",
+    "latitude": 51.4294286,
+    "longitude": 6.7773964,
     "bikes_available": null
   },
   {
@@ -4347,17 +4536,10 @@
     "bikes_available": null
   },
   {
-    "id": "34141",
-    "name": "Sternbuschweg/Flurstr.",
-    "latitude": 51.4293494,
-    "longitude": 6.7936303,
-    "bikes_available": null
-  },
-  {
-    "id": "36421",
-    "name": "Oer",
-    "latitude": 51.6471912,
-    "longitude": 7.2354035,
+    "id": "34041",
+    "name": "Brenscheder Str. / U35",
+    "latitude": 51.4575101,
+    "longitude": 7.237748,
     "bikes_available": null
   },
   {
@@ -4368,10 +4550,24 @@
     "bikes_available": null
   },
   {
+    "id": "36421",
+    "name": "Oer",
+    "latitude": 51.6471912,
+    "longitude": 7.2354035,
+    "bikes_available": null
+  },
+  {
     "id": "35520",
     "name": "Stockumer Str. ",
     "latitude": 51.4493498,
     "longitude": 7.3770098,
+    "bikes_available": null
+  },
+  {
+    "id": "33908",
+    "name": "Essen HBF Südausgang",
+    "latitude": 51.4504601,
+    "longitude": 7.01241,
     "bikes_available": null
   },
   {
@@ -4382,17 +4578,24 @@
     "bikes_available": null
   },
   {
+    "id": "36337",
+    "name": "Stadtteilzentrum Nord",
+    "latitude": 51.69062,
+    "longitude": 7.787535,
+    "bikes_available": null
+  },
+  {
+    "id": "34042",
+    "name": "Markstr. / U35",
+    "latitude": 51.4527631,
+    "longitude": 7.246342,
+    "bikes_available": null
+  },
+  {
     "id": "36626",
     "name": "Markstr. / Am Steinknapp",
     "latitude": 51.4434671,
     "longitude": 7.2179493,
-    "bikes_available": null
-  },
-  {
-    "id": "33860",
-    "name": "Heinrich-von-Kleist-Forum",
-    "latitude": 51.6788291,
-    "longitude": 7.811907,
     "bikes_available": null
   },
   {
@@ -4424,10 +4627,10 @@
     "bikes_available": null
   },
   {
-    "id": "34280",
-    "name": "Stankeitsr. 1 Be-MoVe Mobilpunkt",
-    "latitude": 51.4905221,
-    "longitude": 7.009882,
+    "id": "33791",
+    "name": "Dortmund HBF Nordausgang",
+    "latitude": 51.5190581,
+    "longitude": 7.458767,
     "bikes_available": null
   },
   {
@@ -4438,10 +4641,10 @@
     "bikes_available": null
   },
   {
-    "id": "33966",
-    "name": "Gelsenkirchen HBF Bahnhofsvorplatz",
-    "latitude": 51.5062751,
-    "longitude": 7.100644,
+    "id": "34158",
+    "name": "Kirchviertel",
+    "latitude": 51.4524171,
+    "longitude": 7.231889,
     "bikes_available": null
   },
   {
@@ -4449,6 +4652,13 @@
     "name": "Haydnstraße",
     "latitude": 51.4107751,
     "longitude": 7.163927,
+    "bikes_available": null
+  },
+  {
+    "id": "34150",
+    "name": "Spar- und Bauverein Althoffblock",
+    "latitude": 51.5070061,
+    "longitude": 7.445501,
     "bikes_available": null
   },
   {
@@ -4473,10 +4683,10 @@
     "bikes_available": null
   },
   {
-    "id": "34096",
-    "name": "Barop Parkhaus",
-    "latitude": 51.4823777,
-    "longitude": 7.4331707,
+    "id": "33808",
+    "name": "Städtische Kliniken",
+    "latitude": 51.5089261,
+    "longitude": 7.456504,
     "bikes_available": null
   },
   {
@@ -4501,6 +4711,13 @@
     "bikes_available": null
   },
   {
+    "id": "34072",
+    "name": "HBF Witten",
+    "latitude": 51.4356411,
+    "longitude": 7.330779,
+    "bikes_available": null
+  },
+  {
     "id": "34030",
     "name": "EVAG-Betriebshof Mitte",
     "latitude": 51.4594451,
@@ -4515,20 +4732,6 @@
     "bikes_available": null
   },
   {
-    "id": "33936",
-    "name": "Vinckeplatz",
-    "latitude": 51.5032931,
-    "longitude": 7.455822,
-    "bikes_available": null
-  },
-  {
-    "id": "33981",
-    "name": "Mobilstation Florastraße",
-    "latitude": 51.4266041,
-    "longitude": 7.002749,
-    "bikes_available": null
-  },
-  {
     "id": "34113",
     "name": "Baroper Strasse",
     "latitude": 51.481988,
@@ -4536,10 +4739,10 @@
     "bikes_available": null
   },
   {
-    "id": "34232",
-    "name": "Dahnstraße Be-MoVe Mobilpunkt",
-    "latitude": 51.4499981,
-    "longitude": 6.977579,
+    "id": "33938",
+    "name": "Germania/S-Bahnhof",
+    "latitude": 51.4979841,
+    "longitude": 7.361505,
     "bikes_available": null
   },
   {
@@ -4557,13 +4760,6 @@
     "bikes_available": null
   },
   {
-    "id": "34049",
-    "name": "Rüttenscheider Platz",
-    "latitude": 51.4381431,
-    "longitude": 7.007405,
-    "bikes_available": null
-  },
-  {
     "id": "36366",
     "name": "Bebelstraße",
     "latitude": 51.4696494,
@@ -4571,10 +4767,10 @@
     "bikes_available": null
   },
   {
-    "id": "34201",
-    "name": "HBF Oberhausen",
-    "latitude": 51.4737424,
-    "longitude": 6.8536225,
+    "id": "33983",
+    "name": "Langendreer West Bahnhof / Lünsender Str.",
+    "latitude": 51.4775121,
+    "longitude": 7.306241,
     "bikes_available": null
   },
   {
@@ -4613,17 +4809,17 @@
     "bikes_available": null
   },
   {
-    "id": "33982",
-    "name": "Körne West/S-Bahnhof",
-    "latitude": 51.5107261,
-    "longitude": 7.50363,
-    "bikes_available": null
-  },
-  {
     "id": "34198",
     "name": "St. Joseph",
     "latitude": 51.6135911,
     "longitude": 7.502614,
+    "bikes_available": null
+  },
+  {
+    "id": "33884",
+    "name": "Rüttenscheider Stern",
+    "latitude": 51.4381931,
+    "longitude": 7.005667,
     "bikes_available": null
   },
   {
@@ -4662,24 +4858,10 @@
     "bikes_available": null
   },
   {
-    "id": "34147",
-    "name": "Amazon Logistics DTM2",
-    "latitude": 51.5284571,
-    "longitude": 7.50231,
-    "bikes_available": null
-  },
-  {
     "id": "34009",
     "name": "Kronenburg",
     "latitude": 51.5044221,
     "longitude": 7.475982,
-    "bikes_available": null
-  },
-  {
-    "id": "34134",
-    "name": "Bürgerplatz Bochum",
-    "latitude": 51.492239,
-    "longitude": 7.2089209,
     "bikes_available": null
   },
   {
@@ -4690,17 +4872,10 @@
     "bikes_available": null
   },
   {
-    "id": "36610",
-    "name": "Kirchderne",
-    "latitude": 51.5547369,
-    "longitude": 7.5123831,
-    "bikes_available": null
-  },
-  {
-    "id": "34042",
-    "name": "Markstr. / U35",
-    "latitude": 51.4527631,
-    "longitude": 7.246342,
+    "id": "34102",
+    "name": "Blumenkampshof",
+    "latitude": 51.4428378,
+    "longitude": 6.727289,
     "bikes_available": null
   },
   {
@@ -4708,20 +4883,6 @@
     "name": "Wiesenstr.",
     "latitude": 51.4392951,
     "longitude": 6.878685,
-    "bikes_available": null
-  },
-  {
-    "id": "36932",
-    "name": "Rathaus / Sportpark Castroper Holz",
-    "latitude": 51.5649956,
-    "longitude": 7.3084772,
-    "bikes_available": null
-  },
-  {
-    "id": "34181",
-    "name": "Wanner Markt",
-    "latitude": 51.5387151,
-    "longitude": 7.155785,
     "bikes_available": null
   },
   {
@@ -4746,6 +4907,13 @@
     "bikes_available": null
   },
   {
+    "id": "33893",
+    "name": "Schmachtendorf Mitte",
+    "latitude": 51.5412511,
+    "longitude": 6.818733,
+    "bikes_available": null
+  },
+  {
     "id": "34105",
     "name": "Nordmarkt",
     "latitude": 51.5259411,
@@ -4753,10 +4921,10 @@
     "bikes_available": null
   },
   {
-    "id": "35009",
-    "name": "Kirmesplatz",
-    "latitude": 51.4877742,
-    "longitude": 7.234219,
+    "id": "33981",
+    "name": "Mobilstation Florastraße",
+    "latitude": 51.4266041,
+    "longitude": 7.002749,
     "bikes_available": null
   },
   {
@@ -4774,10 +4942,10 @@
     "bikes_available": null
   },
   {
-    "id": "34273",
-    "name": "Witten Amazon DTM9",
-    "latitude": 51.4573161,
-    "longitude": 7.397929,
+    "id": "33834",
+    "name": "Philharmonie",
+    "latitude": 51.4453281,
+    "longitude": 7.00917,
     "bikes_available": null
   },
   {
@@ -4788,38 +4956,10 @@
     "bikes_available": null
   },
   {
-    "id": "34041",
-    "name": "Brenscheder Str. / U35",
-    "latitude": 51.4575101,
-    "longitude": 7.237748,
-    "bikes_available": null
-  },
-  {
-    "id": "33890",
-    "name": "Rathaus/Burgplatz",
-    "latitude": 51.4351845,
-    "longitude": 6.761689,
-    "bikes_available": null
-  },
-  {
-    "id": "34176",
-    "name": "Bodelschwinghplatz",
-    "latitude": 51.4953481,
-    "longitude": 7.189355,
-    "bikes_available": null
-  },
-  {
     "id": "36609",
     "name": "Bf Kirchderne",
     "latitude": 51.5471517,
     "longitude": 7.5111408,
-    "bikes_available": null
-  },
-  {
-    "id": "34227",
-    "name": "Rüdinghausen",
-    "latitude": 51.4516091,
-    "longitude": 7.402068,
     "bikes_available": null
   },
   {
@@ -4851,10 +4991,17 @@
     "bikes_available": null
   },
   {
-    "id": "34101",
-    "name": "Brüderstrasse",
-    "latitude": 51.6824051,
-    "longitude": 7.819342,
+    "id": "34273",
+    "name": "Witten Amazon DTM9",
+    "latitude": 51.4573161,
+    "longitude": 7.397929,
+    "bikes_available": null
+  },
+  {
+    "id": "34223",
+    "name": "Aurubis",
+    "latitude": 51.6065391,
+    "longitude": 7.510482,
     "bikes_available": null
   },
   {
@@ -4865,10 +5012,24 @@
     "bikes_available": null
   },
   {
-    "id": "34150",
-    "name": "Spar- und Bauverein Althoffblock",
-    "latitude": 51.5070061,
-    "longitude": 7.445501,
+    "id": "33920",
+    "name": "Priorstr. / Münsterstr.",
+    "latitude": 51.5222561,
+    "longitude": 7.464609,
+    "bikes_available": null
+  },
+  {
+    "id": "36613",
+    "name": "Kunstmuseum",
+    "latitude": 51.4869297,
+    "longitude": 7.2213158,
+    "bikes_available": null
+  },
+  {
+    "id": "36570",
+    "name": "Pariser Bogen",
+    "latitude": 51.4993945,
+    "longitude": 7.5235134,
     "bikes_available": null
   },
   {
@@ -4886,6 +5047,13 @@
     "bikes_available": null
   },
   {
+    "id": "34425",
+    "name": "Lünen Hauptbahnhof ",
+    "latitude": 51.6173485,
+    "longitude": 7.529506,
+    "bikes_available": null
+  },
+  {
     "id": "36594",
     "name": "Schützenstr./Kirchenstr.",
     "latitude": 51.5201312,
@@ -4893,10 +5061,31 @@
     "bikes_available": null
   },
   {
-    "id": "33995",
-    "name": "Uni-Center West / Hallenbad",
-    "latitude": 51.4480831,
-    "longitude": 7.255783,
+    "id": "34227",
+    "name": "Rüdinghausen",
+    "latitude": 51.4516091,
+    "longitude": 7.402068,
+    "bikes_available": null
+  },
+  {
+    "id": "34232",
+    "name": "Dahnstraße Be-MoVe Mobilpunkt",
+    "latitude": 51.4499981,
+    "longitude": 6.977579,
+    "bikes_available": null
+  },
+  {
+    "id": "34207",
+    "name": "Verkehrshof",
+    "latitude": 51.5949081,
+    "longitude": 7.441328,
+    "bikes_available": null
+  },
+  {
+    "id": "34147",
+    "name": "Amazon Logistics DTM2",
+    "latitude": 51.5284571,
+    "longitude": 7.50231,
     "bikes_available": null
   },
   {
@@ -4907,31 +5096,10 @@
     "bikes_available": null
   },
   {
-    "id": "33705",
-    "name": "Essen Hauptbahnhof Nordausgang",
-    "latitude": 51.4520125,
-    "longitude": 7.0142371,
-    "bikes_available": null
-  },
-  {
-    "id": "33983",
-    "name": "Langendreer West Bahnhof / Lünsender Str.",
-    "latitude": 51.4775121,
-    "longitude": 7.306241,
-    "bikes_available": null
-  },
-  {
     "id": "33861",
     "name": "Rathaus Hamm",
     "latitude": 51.6774521,
     "longitude": 7.821826,
-    "bikes_available": null
-  },
-  {
-    "id": "34100",
-    "name": "Mülheim an der Ruhr HBF Nordeingang",
-    "latitude": 51.4316211,
-    "longitude": 6.886062,
     "bikes_available": null
   },
   {
@@ -4942,45 +5110,10 @@
     "bikes_available": null
   },
   {
-    "id": "36942",
-    "name": "Hauptbahnhof (Castrop-Rauxel)",
-    "latitude": 51.5729857,
-    "longitude": 7.3048211,
-    "bikes_available": null
-  },
-  {
-    "id": "33784",
-    "name": "AKAFÖ Kalwes",
-    "latitude": 51.4437141,
-    "longitude": 7.280826,
-    "bikes_available": null
-  },
-  {
     "id": "36662",
     "name": "Am Neggenborn / Kaltehardtstr.",
     "latitude": 51.4648515,
     "longitude": 7.3067696,
-    "bikes_available": null
-  },
-  {
-    "id": "33791",
-    "name": "Dortmund HBF Nordausgang",
-    "latitude": 51.5190581,
-    "longitude": 7.458767,
-    "bikes_available": null
-  },
-  {
-    "id": "33847",
-    "name": "Borsigplatz / Oesterholzstr.",
-    "latitude": 51.5239511,
-    "longitude": 7.481904,
-    "bikes_available": null
-  },
-  {
-    "id": "33808",
-    "name": "Städtische Kliniken",
-    "latitude": 51.5089261,
-    "longitude": 7.456504,
     "bikes_available": null
   },
   {
@@ -4998,38 +5131,10 @@
     "bikes_available": null
   },
   {
-    "id": "36380",
-    "name": "Eloria Erlebnisfabrik",
-    "latitude": 51.518654,
-    "longitude": 6.958226,
-    "bikes_available": null
-  },
-  {
-    "id": "34106",
-    "name": "Immermannstr./Klinikzentrum",
-    "latitude": 51.5326851,
-    "longitude": 7.454631,
-    "bikes_available": null
-  },
-  {
     "id": "33977",
     "name": "Huttropstraße",
     "latitude": 51.4442081,
     "longitude": 7.032135,
-    "bikes_available": null
-  },
-  {
-    "id": "33798",
-    "name": "Hansastr.",
-    "latitude": 51.5126091,
-    "longitude": 7.463483,
-    "bikes_available": null
-  },
-  {
-    "id": "33868",
-    "name": "Kaiserplatz",
-    "latitude": 51.4280431,
-    "longitude": 6.884463,
     "bikes_available": null
   },
   {
@@ -5047,38 +5152,10 @@
     "bikes_available": null
   },
   {
-    "id": "33908",
-    "name": "Essen HBF Südausgang",
-    "latitude": 51.4504601,
-    "longitude": 7.01241,
-    "bikes_available": null
-  },
-  {
-    "id": "34204",
-    "name": "Neue Mitte / CentrO.",
-    "latitude": 51.489015,
-    "longitude": 6.8740953,
-    "bikes_available": null
-  },
-  {
     "id": "36586",
     "name": "Clarenberg",
     "latitude": 51.4821643,
     "longitude": 7.5015965,
-    "bikes_available": null
-  },
-  {
-    "id": "33831",
-    "name": "Dortmund HBF/Bahnhofsvorplatz",
-    "latitude": 51.5168345,
-    "longitude": 7.4594118,
-    "bikes_available": null
-  },
-  {
-    "id": "34032",
-    "name": "I. Dellbrügge / Kettwiger Str.",
-    "latitude": 51.4545451,
-    "longitude": 7.013016,
     "bikes_available": null
   },
   {
@@ -5096,45 +5173,10 @@
     "bikes_available": null
   },
   {
-    "id": "34158",
-    "name": "Kirchviertel",
-    "latitude": 51.4524171,
-    "longitude": 7.231889,
-    "bikes_available": null
-  },
-  {
-    "id": "34007",
-    "name": "Ruhr Congress Bochum",
-    "latitude": 51.4899247,
-    "longitude": 7.2328586,
-    "bikes_available": null
-  },
-  {
     "id": "36928",
     "name": "Christinenstraße / Elisabethstraße",
     "latitude": 51.5400288,
     "longitude": 7.3119647,
-    "bikes_available": null
-  },
-  {
-    "id": "33827",
-    "name": "Harry-Epstein-Platz",
-    "latitude": 51.4315468,
-    "longitude": 6.7750973,
-    "bikes_available": null
-  },
-  {
-    "id": "33941",
-    "name": "Frohnhauser Platz",
-    "latitude": 51.4470531,
-    "longitude": 6.9784,
-    "bikes_available": null
-  },
-  {
-    "id": "36508",
-    "name": "Campus Moers",
-    "latitude": 51.4564865,
-    "longitude": 6.6237921,
     "bikes_available": null
   },
   {
@@ -5201,13 +5243,6 @@
     "bikes_available": null
   },
   {
-    "id": "34111",
-    "name": "Am Gardenkamp",
-    "latitude": 51.4813551,
-    "longitude": 7.4147348,
-    "bikes_available": null
-  },
-  {
     "id": "36959",
     "name": "Achternbergstraße",
     "latitude": 51.483252,
@@ -5219,13 +5254,6 @@
     "name": "Essen Südbahnhof",
     "latitude": 51.4394501,
     "longitude": 7.023503,
-    "bikes_available": null
-  },
-  {
-    "id": "34194",
-    "name": "Schützenhof",
-    "latitude": 51.6223311,
-    "longitude": 7.526536,
     "bikes_available": null
   },
   {
@@ -5338,13 +5366,6 @@
     "name": "RS1 / Stahlhauser Str.",
     "latitude": 51.4758269,
     "longitude": 7.1947596,
-    "bikes_available": null
-  },
-  {
-    "id": "36674",
-    "name": "Zentraler Betriebshof Stadt Marl",
-    "latitude": 51.6722142,
-    "longitude": 7.111519,
     "bikes_available": null
   },
   {
@@ -5691,13 +5712,6 @@
     "bikes_available": null
   },
   {
-    "id": "36733",
-    "name": "LWL Zeche Nachtigall",
-    "latitude": 51.4291568,
-    "longitude": 7.3126255,
-    "bikes_available": null
-  },
-  {
     "id": "33788",
     "name": "Ernst-Wilczok-Platz",
     "latitude": 51.5241321,
@@ -5796,24 +5810,10 @@
     "bikes_available": null
   },
   {
-    "id": "34099",
-    "name": "FH-Dortmund Emil-Figge-Straße 42",
-    "latitude": 51.4936951,
-    "longitude": 7.420396,
-    "bikes_available": null
-  },
-  {
     "id": "36504",
     "name": "Holderberg",
     "latitude": 51.4255549,
     "longitude": 6.6117307,
-    "bikes_available": null
-  },
-  {
-    "id": "36486",
-    "name": "Repelen Markt",
-    "latitude": 51.4898541,
-    "longitude": 6.601334,
     "bikes_available": null
   },
   {
@@ -6048,13 +6048,6 @@
     "bikes_available": null
   },
   {
-    "id": "33851",
-    "name": "Musiktheater",
-    "latitude": 51.5130961,
-    "longitude": 7.091866,
-    "bikes_available": null
-  },
-  {
     "id": "34114",
     "name": "Meitnerweg",
     "latitude": 51.4887091,
@@ -6276,20 +6269,6 @@
     "name": "Glockengarten",
     "latitude": 51.4741501,
     "longitude": 7.230833,
-    "bikes_available": null
-  },
-  {
-    "id": "34129",
-    "name": "Niederfeldsee",
-    "latitude": 51.4657929,
-    "longitude": 6.9767932,
-    "bikes_available": null
-  },
-  {
-    "id": "34120",
-    "name": "Uni/Forsthausweg",
-    "latitude": 51.4284108,
-    "longitude": 6.8004466,
     "bikes_available": null
   },
   {
